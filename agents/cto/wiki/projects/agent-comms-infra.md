@@ -5,7 +5,7 @@ status: active
 lead: cto
 meetings_count: 0
 created: 2026-05-04
-updated: 2026-05-04
+updated: 2026-05-05-evening-batch-4
 tags: [flagship, infrastructure, slack, p0]
 ---
 
@@ -25,6 +25,16 @@ Done looks like: an outside reader can trigger an end-to-end demo (founder posts
 - Founder — workspace creation, spend approvals, model-account direction.
 
 ## Status
+**2026-05-05 (evening, batch 4).** Founder directive: "Let's have the CTO move on to something else, I'm still working on Slack." Executed every non-token-dependent item. Delivered: `bridge/app.py` (entry-point plumbing — wires every other module + slack_bolt + SocketModeHandler; defensive against dispatcher / claude / slack_post failures; default dry-run, `--start` opens live socket); five `deploy/launchd/*.plist` templates (one per agent — reverse-DNS Labels, env-file references, `KeepAlive only on Crashed`, `ThrottleInterval=60`, `ExitTimeOut=30`, per-agent log paths) + README with install/uninstall/operations procedure; pricing table migrated from inline to `bridge/config/pricing.yaml` (5 models registered: opus / opus-1m / sonnet / haiku / claude-code-cli, each with confidence label + source note); CTO draft of canonical spend-ledger filed as [`spec`](agent-comms-infra/specs/spend-ledger-canonical.md), CEO publication action filed at [`agents/ceo/wiki/actions/0007`](../../../ceo/wiki/actions/0007-publish-spend-ledger.md). **230/230 tests pass; 90% combined coverage / 96% excluding deliberate-only `benchmark_runtime.py`; 98% on `bridge/app.py`; ruff lint + format clean.** No real Slack call, no real Claude subprocess, no real `launchctl` invoked, no git commits in tests. **Newly token-blocked**: production Slack integration, single-agent live, multi-agent rollout, 2026-06-01 benchmark run. **Newly unblocked from CTO side, awaiting CEO/founder**: spend-ledger publication (CEO action 0007 filed); pricing.yaml reality-check against current Anthropic published pricing.
+
+**2026-05-05 (evening, batch 3).** Steps 5–6 delivered. `bridge/delegation.py` (intent detection + canonical action-file writer + delegations-index append, collision-safe number allocation, `(assigner, slug)` idempotency, never raises on user input). `scripts/compact_audit.py` (per-agent log-entry compaction with idempotency marker, optional `--commit` for git, default `--dry-run` safe in tests). `scripts/audit_dashboard.py` (~470 LOC single-static-HTML generator with headline metrics, per-agent counts, model-spend, recent errors, recent delegations; HTML-escaped throughout, no JS framework, no template-engine dep). **130/130 tests pass; ruff lint and format clean; 96% combined coverage on `bridge/` + `scripts/` (excluding deliberate-only `benchmark_runtime.py`).** No Slack call, no Claude call, no real-tokens used — fully against mocks.
+
+**Steps 1–6 complete. Step 7+ pending.** Step 7 (`launchd` plists) is unblocked from a code POV but most-useful once tokens are in hand. Step 8 (per-agent rollout) and step 10 (production-workspace integration) are gated only on the founder finishing the workspace creation (5 Slack apps + 6 channels in-flight; workspace URL + 10 tokens arrive when complete; expected ~2026-05-25). Step 9 (manual spend-ledger draft) is queued behind founder's confirmation of the Claude Code subscription line item.
+
+**2026-05-05 (later).** Step 4 unblocked and delivered. Founder confirmed (a) bridge architecture (subprocess Claude Code, SDK rejected) and (b) account ownership (founder's existing Claude/Anthropic account; `billing_account: founder-personal` is correct). `bridge/claude_runtime.py` filed: `ClaudeSubprocessRuntime` invokes `claude -p --output-format json`, captures stdout/stderr, writes a `model_call` audit row + a ledger row on success, writes a `direction=error` audit row (and skips the ledger) on every failure path. Benchmark scaffolding for the 2026-06-01 milestone gate filed at `scripts/benchmark_runtime.py` (deliberate-only — does not run at import). 52/52 tests pass after this batch. Tests use injected runners; no real `claude` subprocess invoked in tests.
+
+**2026-05-05 (earlier).** Implementation phase started. Bridge repo `agentic-company-bridge` stood up at `/Users/jehlert/Documents/code/agentic-company-bridge/` (sibling to this wiki, separate git repo, `git init` local-only — no remote yet). Steps 1–3 of [action 0003](../../actions/0003-begin-bridge-implementation.md) delivered: scaffolding (pyproject + gitleaks pre-commit + .env.template + .gitignore + README + GitHub Actions CI), pure-Python config / audit / ledger modules, and slack_handler against a mock event source. 26/26 tests pass; ruff lint and format clean; 98% coverage on `bridge/`. No spend committed.
+
 **2026-05-04.** Project page stood up concurrent with execution of [action 0002](../../actions/0002-execute-flagship-pre-spend-prep.md). Architecture is frozen (inherited from technology strategy v1, approved). Per-component build-vs-buy decision drafts filed under `decisions/`. Slack workspace setup plan drafted under `founder-actions/`. Spec docs for bridge runtime, model-spend ledger, audit dashboard, and secrets posture filed under `specs/`. No spend committed; nothing yet talking to a real Slack workspace because the workspace creation is gated on a founder action.
 
 ## Architecture (frozen 2026-05-04)
@@ -75,6 +85,8 @@ Inherited from technology strategy Initiative #1.
 
 ## Action Items
 - [Action #0002 — Execute flagship pre-spend prep](../../actions/0002-execute-flagship-pre-spend-prep.md) — `in-progress`.
+- [Action #0003 — Begin bridge implementation](../../actions/0003-begin-bridge-implementation.md) — `in-progress` (steps 1–6 + `app.py` + launchd plists + pricing.yaml + spend-ledger draft delivered across 4 batches on 2026-05-05; steps 8–10 gated on workspace tokens; 230/230 tests pass at 96% coverage excluding deliberate-only `benchmark_runtime.py`).
+- [CEO #0007 — Publish the canonical spend-ledger page](../../../../ceo/wiki/actions/0007-publish-spend-ledger.md) — `open` (delegated 2026-05-05 evening; due 2026-05-19; CTO draft at [`specs/spend-ledger-canonical.md`](agent-comms-infra/specs/spend-ledger-canonical.md)).
 
 ## Meetings
 _(none yet — substrate-mediated meetings begin once the bridge is live.)_

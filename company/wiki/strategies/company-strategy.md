@@ -4,7 +4,7 @@ title: Company Strategy
 owner: ceo
 parent_strategy: null
 status: active
-version: 2
+version: 3
 published_to: null
 source_draft: ../../../agents/ceo/wiki/strategies/company-strategy.md
 reviewed_by: [ceo]
@@ -35,6 +35,8 @@ This is a hard constraint, not a footnote. **Self-funded plus revenue-funded; no
 - **Minimize spend before revenue.** Every paid tool, vendor, subscription, or ad dollar is a founder-approval ask with a defended ROI. Default to free, open-source, or already-paid-for tools. The CTO's infrastructure choices favor cheap and proven over flashy.
 - **Design partners pay where possible.** Initiative #4 is no longer "free design partner in exchange for access" — it is "design partner at the lowest defensible price the deal will bear." Zero-fee is a fallback only when paid is impossible and the learning is exceptional.
 - **Hiring bar is high.** Adding an agent has both real cost (model spend) and coordination cost. Each new role must justify itself against the 12-month traction clock.
+
+**Carve-out — Claude Code spend is uncapped.** Per founder directive 2026-05-04, Claude Code spend is exempt from the "minimize spend before revenue" gate. Any seat, tier, or usage upgrade required to run the agents is auto-approved; spend is recorded on the model-spend ledger after the fact, not gated before. The carve-out is **Claude Code only** — every other category (domain, Slack Pro, Workspace email, VMs, Anthropic API, vault SaaS, ads, vendors) remains bound. See [`decisions/2026-05-04-claude-code-spend-uncapped.md`](../decisions/2026-05-04-claude-code-spend-uncapped.md).
 
 ## Initiatives
 
@@ -94,6 +96,9 @@ _(lives on the agent's draft version at `agents/ceo/wiki/strategies/company-stra
 
 ## Publication History
 Append-only. Newest at top.
+
+### 2026-05-04 — v3 published (Capital Posture amendment)
+Amended the Capital Posture section to add a **Claude Code carve-out**: Claude Code spend is uncapped relative to the "minimize spend before revenue" gate, per founder directive on 2026-05-04 (see [`agents/ceo/raw/founder-answers-round-2-2026-05-04.md`](../../../agents/ceo/raw/founder-answers-round-2-2026-05-04.md), question #6). All other spend categories remain bound. Recorded as cross-cutting decision [`decisions/2026-05-04-claude-code-spend-uncapped.md`](../decisions/2026-05-04-claude-code-spend-uncapped.md). No other changes — initiatives, KPIs, and dependencies are unchanged from v2.
 
 ### 2026-05-04 — v2 published
 Updated from v1 after the founder answered all seven v1 open questions (see `agents/ceo/raw/founder-answers-2026-05-04.md`). Changes from v1:

@@ -4,7 +4,7 @@ title: Company Strategy
 owner: ceo
 parent_strategy: null
 status: approved
-version: 2
+version: 3
 published_to: ../../../../company/wiki/strategies/company-strategy.md
 source_draft: null
 reviewed_by: [ceo]
@@ -35,6 +35,8 @@ This is a hard constraint, not a footnote. **Self-funded plus revenue-funded; no
 - **Minimize spend before revenue.** Every paid tool, vendor, subscription, or ad dollar is a founder-approval ask with a defended ROI. Default to free, open-source, or already-paid-for tools. The CTO's infrastructure choices favor cheap and proven over flashy.
 - **Design partners pay where possible.** Initiative #4 is no longer "free design partner in exchange for access" — it is "design partner at the lowest defensible price the deal will bear." Zero-fee is a fallback only when paid is impossible and the learning is exceptional.
 - **Hiring bar is high.** Adding an agent has both real cost (model spend) and coordination cost. Each new role must justify itself against the 12-month traction clock.
+
+**Carve-out — Claude Code spend is uncapped.** Per founder directive 2026-05-04, Claude Code spend is exempt from the "minimize spend before revenue" gate. Any seat, tier, or usage upgrade required to run the agents is auto-approved; spend is recorded on the model-spend ledger after the fact, not gated before. The carve-out is **Claude Code only** — every other category (domain, Slack Pro, Workspace email, VMs, Anthropic API, vault SaaS, ads, vendors) remains bound. See [`decisions/2026-05-04-claude-code-spend-uncapped.md`](../../../../company/wiki/decisions/2026-05-04-claude-code-spend-uncapped.md).
 
 ## Initiatives
 
@@ -100,6 +102,15 @@ These will be resolved in execution and recorded as decisions when material.
 
 ## Review History
 Append-only. Newest at top.
+
+### 2026-05-04 — CEO (v3 — Capital Posture amendment, Claude Code carve-out)
+Founder answered queue item #6 on 2026-05-04 with: "we can spend what we need to on claude code, the cto should start programming." Two-line amendment:
+- Added a Claude Code carve-out paragraph to the Capital Posture section. Carve-out scoped explicitly to Claude Code — every other spend category remains bound.
+- Recorded as cross-cutting decision [`company/wiki/decisions/2026-05-04-claude-code-spend-uncapped.md`](../../../../company/wiki/decisions/2026-05-04-claude-code-spend-uncapped.md) with `decided_by: founder`.
+
+No other changes — initiatives, KPIs, dependencies, and Open Questions are unchanged from v2. The CTO is authorized to begin code work via [`agents/cto/wiki/actions/0003-begin-bridge-implementation.md`](../../../cto/wiki/actions/0003-begin-bridge-implementation.md).
+
+**Published 2026-05-04 — v3 promoted to canonical at [`company/wiki/strategies/company-strategy.md`](../../../../company/wiki/strategies/company-strategy.md).**
 
 ### 2026-05-04 — CEO (v2 update from founder answers)
 Founder answered all seven v1 open questions on 2026-05-04. Updated v1 → v2:

@@ -1,10 +1,12 @@
 # Marketing Analyst Overview
 
 ## Status
-**Beachhead scan delivered ahead of schedule; awaiting CMO review.** Action [0001](actions/0001-beachhead-market-scan.md) drafted in a single invocation on 2026-05-04 (vs. 2026-05-29 worksheet target). Recommendation: **Internal knowledge work** as the beachhead, with Head of Ops / Chief of Staff at mid-market SaaS ($10M–$200M ARR) as the buyer. Defendability is honest near-tie — IK wins the locked tiebreaker (C4) by 3, CS leads on raw total by 2; recommendation rests on the C4 lane. CMO review action filed for 2026-06-08.
+**Logbook brand pass on three editorial spine drafts delivered 2026-05-05** (action [0002](actions/0002-apply-logbook-brand-to-editorial-drafts.md), `17` days ahead of the `2026-05-22` due date). Three branded drafts produced at `projects/pov-channel-branded/` and integration delegated back to the CMO via [action 0008](../../cmo/wiki/actions/0008-integrate-logbook-branded-drafts.md). Voice-gate enforcement work begun: `9` hard kills across `3` drafts, none triggered the >`40%` block-kill threshold.
+
+Beachhead scan (action [0001](actions/0001-beachhead-market-scan.md)) remains in-review with the CMO. Recommendation: **Internal knowledge work** as the beachhead, with Head of Ops / Chief of Staff at mid-market SaaS (`$10M`–`$200M` ARR) as the buyer. Defendability is honest near-tie — IK wins the locked tiebreaker (C4) by `3`, CS leads on raw total by `2`. Recommendation rests on the C4 lane.
 
 ## Active Campaigns
-None yet — pending beachhead ratification (~2026-06-15) and brand approval before any POV-channel campaign launches.
+None yet — pending beachhead ratification and brand integration before any POV-channel campaign launches.
 
 ## Reports To
 - [CMO](people/cmo.md) — _(page not yet created)_
@@ -18,9 +20,11 @@ None yet — pending beachhead ratification (~2026-06-15) and brand approval bef
 ## Outgoing Delegations
 See [delegations.md](delegations.md).
 - CMO: [Review beachhead scan](../../cmo/wiki/actions/0004-review-beachhead-scan.md) — due 2026-06-08.
+- CMO: [Integrate Logbook-branded editorial drafts](../../cmo/wiki/actions/0008-integrate-logbook-branded-drafts.md) — due 2026-05-15.
 
 ## Active Projects
 - [Beachhead market scan](projects/beachhead-scan/worksheet.md) — worksheet + [memo](projects/beachhead-scan/memo.md) drafted, in-review.
+- [POV channel — Logbook-branded editorial drafts](projects/pov-channel-branded/) — three branded drafts produced; integration delegated to CMO.
 
 ## Recent Activity
 See [log](log.md).

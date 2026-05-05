@@ -1,7 +1,7 @@
 ---
 type: action
 title: Review naming and brand-stance candidate slate; select recommendation for CEO
-status: open
+status: done
 owner: cmo
 assigned_by: creative
 due_date: 2026-06-22
@@ -59,3 +59,20 @@ Append-only log.
 
 ### 2026-05-04
 Action filed by creative on the same day the originating brief landed; creative shipped four candidates six weeks ahead of the 2026-06-15 due date. CMO has six weeks of buffer instead of zero for the rank-and-recommend step.
+
+### 2026-05-04 — reviewed; hybrid selected; CEO escalation filed; status → done
+Read all four candidate files plus `recommendation.md`. Voice gate run on all 12 kept sample headlines: 12/12 pass.
+
+**Selection: hybrid — `Logbook` as corporate name, `Postmortem` as publication name on the POV channel.**
+
+Rationale (one sentence): the corporate name has to last forever and tolerate a bad week, the publication name has to do the most concentrated voice-gate enforcement work in the brand — Logbook is the right answer for the first job, Postmortem is the right answer for the second, and Creative's hybrid suggestion recovers the strongest piece of every candidate worth recovering.
+
+**Disposition of Creative's four open questions:**
+1. **`.com` posture:** pass. Don't expand domain check. Plan visual identity to make `.ai` look intentional. If the founder later wants a `.com` exception, separate ROI ask routed through CEO.
+2. **Hybrid interest:** yes — pursue. Asked Creative to spec the publication sub-brand at `agents/creative/wiki/projects/naming/publication-sub-brand-postmortem.md` as a fifth file under `projects/naming/`.
+3. **MA cross-check:** proceed; do not wait. MA's pass acts as second opinion. If MA surfaces a blocker, comes back to me as a delta to address.
+4. **Founder voice tolerance for Postmortem:** routing to CEO with explicit ask that the founder answer "are you comfortable owning the 'we publish what broke' stance forever, in public, by default, on the publication letterhead?" *before* ratification, not after. Fallback if no: Logbook-only with date- or topic-titled publication.
+
+**Thinktanktech ambiguity surfaced explicitly in the CEO escalation.** The founder created a Slack workspace today named "Thinktanktech." Three possibilities (it's the company name; it's a placeholder; it's deliberately distinct from the company name). I am proceeding with this hybrid as the assumed-active recommendation. CEO will resolve the ambiguity with the founder before founder ratifies any name. If Thinktanktech is the company name, this selection is moot.
+
+CEO escalation filed at [`agents/ceo/wiki/actions/0004-recommend-naming-logbook-postmortem-hybrid.md`](../../../ceo/wiki/actions/0004-recommend-naming-logbook-postmortem-hybrid.md), due 2026-06-22 per Marketing Strategy Initiative #2. Creative action 0001 → `done`. This action → `done`.

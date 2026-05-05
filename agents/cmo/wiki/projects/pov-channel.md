@@ -5,8 +5,8 @@ status: active
 lead: cmo
 meetings_count: 0
 created: 2026-05-04
-updated: 2026-05-04
-tags: [pov-channel, editorial, content, brand]
+updated: 2026-05-05
+tags: [pov-channel, editorial, content, brand, logbook]
 ---
 
 # POV Channel — editorial calendar and launch run
@@ -25,7 +25,14 @@ This project page covers the **editorial calendar, the editorial spine, the per-
 - Founder — decides the public-spend-transparency question (gates piece #6 variant choice).
 
 ## Status
-**2026-05-04** — Project created. Editorial spine locked from marketing strategy v1. First 3 drafts being authored in-house by CMO before MA spine-handoff. Naming and beachhead are upstream dependencies: piece #1 (manifesto) and piece #3 (first "what broke this week") are pre-brand drafts (placeholder author/voice — final pass after naming). Piece #2 (beachhead-scan rubric and result) is locked as placeholder until beachhead ratifies on 2026-06-15. Piece #6 dual variants pending founder ruling on public spend transparency.
+**2026-05-05** — **Drafts 1–3 are now Logbook-branded and `ready` for the soft-launch sequence.** MA delivered the brand pass on action 0002 (2026-05-05); CMO integrated the branded drafts via action [0008](../actions/0008-integrate-logbook-branded-drafts.md) same-day. Pre-brand placeholders archived in `drafts/archive-pre-brand/` for traceability. Locked titles + publication targets:
+- Slot 1: `Logbook · 2026-W28 — On why this exists and what it will not become.` → published `2026-07-08`.
+- Slot 2: `Logbook · 2026-W29 — On how we picked the function we operate from.` → published `2026-07-15`. IK content fill complete; the entry publicly owns the near-tie defendability and the C4-lane win (CMO ratified MA's honest-near-tie framing on integration — see log entry 2026-05-05).
+- Slot 3: `Logbook · 2026-W30 — On what broke this week.` → published `2026-07-22`. Episode preserved (defensive sequencing → reactive scramble); voice + visual pass only.
+
+Voice-rejection-rate KPI calibration: CMO ruled **line-level** on integration (9 hard kills across 3 drafts on this pass; draft-level reading would be 0% — meaningless against the strategy's "0% means the gate is not real" floor). CEO action [0006](../../../ceo/wiki/actions/0006-revise-marketing-strategy-v2-kpi-calibration.md) filed to fold the line-level reading into Marketing Strategy v2 KPI definition before canonical promotion.
+
+**2026-05-04** — Project created. Editorial spine locked from marketing strategy v1. First 3 drafts authored in-house by CMO pre-brand before MA spine-handoff. Naming and beachhead were upstream dependencies (both ratified 2026-05-04; brand guidelines approved 2026-05-05).
 
 ## Editorial Spine — 8 Pieces Total
 
@@ -33,9 +40,9 @@ The spine is named in the [marketing strategy](../../../company/wiki/strategies/
 
 | Slot | Topic | Spine ref | Status | Owner | Notes |
 |---|---|---|---|---|---|
-| 1 | **Manifesto** — Why we exist and what we will and will not do. | spine #1 | drafted (pre-brand, this project's `drafts/01-manifesto.md`) | CMO draft → MA polish | Anchor piece. Published only once. Voice-gate calibration piece. |
-| 2 | **How we picked our first market function** — the beachhead scan rubric and result. | spine #2 | drafted as placeholder (`drafts/02-how-we-picked-our-function.md`); final after CEO ratification 2026-06-15 | CMO draft → MA polish | Locks our beachhead in public. Cannot publish until CEO ratification recorded in `company/wiki/decisions/`. |
-| 3 | **What broke this week (1 of 2)** — first instance of the recurring format. | spine #3 | drafted (pre-brand, `drafts/03-what-broke-this-week.md`) | CMO draft → MA polish | Concrete internal failure, narrated. Voice in its purest form. |
+| 1 | **`Logbook · 2026-W28 — On why this exists and what it will not become.`** | spine #1 | **`ready`** (Logbook-branded, `drafts/01-manifesto.md`) | CMO draft → MA brand pass → CMO integrated 2026-05-05 | Anchor piece. Voice-gate calibration. Publication target `2026-07-08`. |
+| 2 | **`Logbook · 2026-W29 — On how we picked the function we operate from.`** | spine #2 | **`ready`** (Logbook-branded, IK-filled, `drafts/02-how-we-picked-our-function.md`) | CMO draft → MA brand pass + IK content fill → CMO integrated 2026-05-05 | Locks IK beachhead in public. Owns the near-tie defendability + C4-lane win. CEO ratification recorded [`2026-05-04`](../../../company/wiki/decisions/2026-05-04-beachhead-internal-knowledge-work.md). Publication target `2026-07-15`. |
+| 3 | **`Logbook · 2026-W30 — On what broke this week.`** (recurring, 1 of 2) | spine #3 | **`ready`** (Logbook-branded, `drafts/03-what-broke-this-week.md`) | CMO draft → MA brand pass → CMO integrated 2026-05-05 | Concrete internal failure, narrated. Voice in its purest form. Publication target `2026-07-22`. |
 | 4 | **How an autonomous agent escalates a decision to a human** — CTO flagship piece. | spine #4 | not drafted; depends on flagship maturity (2026-06-15 milestone per tech strategy) | MA draft (with CTO byline) | If flagship slips, substitute another "what broke this week" or piece #7. CMO surfaces slip to CEO if hit. |
 | 5 | **The first thing we got wrong about agent communication** — CTO co-byline. | spine #5 | not drafted; depends on flagship post-mortem material | MA draft (with CTO co-byline) | Same flagship dependency as #4. |
 | 6 | **What it costs to run an agentic company per week** — transparent spend post. | spine #6 | **dual variants required** | MA draft, CMO ranks variants pre-publish | Variant A: concrete numbers. Variant B: ranges only. Founder picks. **CEO ruling: ranges-only is the leading variant** pending founder confirmation. Do not publish until founder rules. |
@@ -68,11 +75,15 @@ Marketing analyst will choose the platform within the capital-posture envelope. 
 
 ## Milestones
 - [x] Editorial calendar drafted — 2026-05-04 (this file).
-- [x] First 3 drafts complete (pre-brand) — 2026-05-04 (in `drafts/`).
+- [x] First 3 drafts complete (pre-brand) — 2026-05-04 (in `drafts/`, archived 2026-05-05).
+- [x] Brand name approved by founder — 2026-05-04 (Logbook ratified, decision recorded).
+- [x] Logbook brand guidelines v1 approved — 2026-05-05.
+- [x] First 3 drafts Logbook-branded and integrated — 2026-05-05 (action [0008](../actions/0008-integrate-logbook-branded-drafts.md)).
 - [ ] Piece #6 dual variants drafted — target 2026-06-01 (after MA picks up the spine handoff).
-- [ ] Brand name approved by founder — target 2026-07-06 (per marketing strategy KPI).
 - [ ] Channel platform live (account created, masthead live, no published pieces yet) — target 2026-07-01.
 - [ ] Piece #1 (manifesto) published — soft-launch, target 2026-07-08.
+- [ ] Piece #2 published — target 2026-07-15.
+- [ ] Piece #3 published — target 2026-07-22.
 - [ ] 8th piece published — target 2026-08-01.
 - [ ] 250 engaged subscribers, ≥40% open rate on trailing 3 issues — target 2026-08-01.
 - [ ] ≥3 inbound mid-market SaaS conversations from the channel — target 2026-08-01.
@@ -82,9 +93,10 @@ Marketing analyst will choose the platform within the capital-posture envelope. 
 - Action `0002` (marketing analyst, to be filed) — editorial calendar handoff + drafting from piece #4 onward + piece #6 dual variants. Holds until the first 3 CMO-authored drafts are reviewed and ready to set the voice baseline.
 
 ## Drafts
-- [01 — Manifesto](pov-channel/drafts/01-manifesto.md)
-- [02 — How we picked our first market function (placeholder until ratification)](pov-channel/drafts/02-how-we-picked-our-function.md)
-- [03 — What broke this week (1 of 2)](pov-channel/drafts/03-what-broke-this-week.md)
+- [01 — `Logbook · 2026-W28 — On why this exists and what it will not become.`](pov-channel/drafts/01-manifesto.md) — `ready`. Branded source: [MA's pov-channel-branded/01-manifesto.md](../../../marketing-analyst/wiki/projects/pov-channel-branded/01-manifesto.md).
+- [02 — `Logbook · 2026-W29 — On how we picked the function we operate from.`](pov-channel/drafts/02-how-we-picked-our-function.md) — `ready`. Branded source: [MA's pov-channel-branded/02-how-we-picked-our-function.md](../../../marketing-analyst/wiki/projects/pov-channel-branded/02-how-we-picked-our-function.md).
+- [03 — `Logbook · 2026-W30 — On what broke this week.`](pov-channel/drafts/03-what-broke-this-week.md) — `ready`. Branded source: [MA's pov-channel-branded/03-what-broke-this-week.md](../../../marketing-analyst/wiki/projects/pov-channel-branded/03-what-broke-this-week.md).
+- Pre-brand placeholders archived at [`pov-channel/drafts/archive-pre-brand/`](pov-channel/drafts/archive-pre-brand/) for traceability.
 
 ## Meetings
 _(none yet)_
