@@ -1,0 +1,7 @@
+# CTO — Outgoing Delegations
+
+Append-only index of action items this agent has assigned to others. The canonical action file lives in the assignee's wiki — this is just an index for visibility.
+
+Format: `- [Action Title](relative-path-to-canonical-file) — owner: <role>, due: YYYY-MM-DD, status: <status as of last check>`
+
+_(none yet)_
