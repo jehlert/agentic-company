@@ -4,4 +4,4 @@ Append-only index of action items this agent has assigned to others. The canonic
 
 Format: `- [Action Title](relative-path-to-canonical-file) — owner: <role>, due: YYYY-MM-DD, status: <status as of last check>`
 
-_(none yet)_
+- [Review naming and brand-stance candidate slate](../../cmo/wiki/actions/0005-review-naming-and-brand-stance.md) — owner: cmo, due: 2026-06-22, status: open

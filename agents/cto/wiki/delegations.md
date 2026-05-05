@@ -4,4 +4,4 @@ Append-only index of action items this agent has assigned to others. The canonic
 
 Format: `- [Action Title](relative-path-to-canonical-file) — owner: <role>, due: YYYY-MM-DD, status: <status as of last check>`
 
-_(none yet)_
+- [Review Technology Strategy (v1, in-review)](../../ceo/wiki/actions/0001-review-technology-strategy.md) — owner: ceo, due: 2026-05-18, status: open _(delegated 2026-05-04; closes the loop on the CTO's draft action 0001 and surfaces the founder-approval asks listed in the strategy's Open Questions)_
