@@ -1,0 +1,138 @@
+# Regenerate the public Initiative 4 audit dashboard.
+#
+# What it does
+#   On a schedule (and on push to main that touches audit data) this workflow:
+#     1. Checks out THIS repo (agentic-company) for audit JSONL data.
+#     2. Checks out the bridge repo (agentic-company-bridge) for the
+#        dashboard generator.
+#     3. Checks out the website repo (agentic-company-website) as the write
+#        target.
+#     4. Sets up Python 3.12, installs the bridge as an editable package
+#        (gives us the `audit_dashboard.py` script with its dependencies).
+#     5. Runs `scripts/regenerate_audit_dashboard.sh` to produce
+#        `agentic-company-website/public/audit/index.html`.
+#     6. If the file changed, commits + pushes to the website repo on `main`.
+#
+# Why a schedule and not realtime
+#   The audit JSONL data accumulates locally (founder's machine where the
+#   PostToolUse hook fires); to push that data here we'd need a separate
+#   pipeline. v1: founder syncs the audit JSONL files into the agentic-company
+#   repo (via a normal commit when work is logged); the daily cron picks up
+#   the new data on the next run. v2: a launchd / cron job on the founder's
+#   machine pushes the JSONL files automatically. v3: the hook itself pushes
+#   on each fire (rejected for v1 — too eager and it's not load-bearing).
+#
+# Founder one-time setup (~5 minutes)
+#   1. Create a fine-grained personal access token (PAT) on github.com:
+#      Settings → Developer settings → Personal access tokens → Fine-grained
+#      tokens → Generate new token. Scope:
+#        - Repository access: only `agentic-company-website`.
+#        - Repository permissions: Contents (read & write).
+#      Expiration: 90 days (max for fine-grained tokens by default; bump on
+#      renewal).
+#   2. Add the PAT as a repository secret on the agentic-company repo:
+#      Settings → Secrets and variables → Actions → New repository secret.
+#      Name: `WEBSITE_REPO_PAT`. Value: the PAT from step 1.
+#   3. (Optional but recommended) Add the bridge repo URL as a repository
+#      variable so future-you can swap forks without editing this workflow:
+#      Settings → Secrets and variables → Actions → Variables → New variable.
+#      Name: `BRIDGE_REPO`. Value: `jehlert/agentic-company-bridge`.
+#      If unset, the workflow defaults to `jehlert/agentic-company-bridge`.
+#   4. Push the bridge repo to GitHub (it currently lives only as a local
+#      directory on the founder's machine). Required because the workflow
+#      checks it out as a git ref. If the bridge stays local-only forever,
+#      the workflow can be flipped to vendor the dashboard generator into
+#      THIS repo's `scripts/` — file as a follow-up if it becomes load-bearing.
+#
+# Failure modes
+#   - PAT missing/expired: workflow's commit step fails with auth error.
+#     Founder rotates the PAT and re-runs.
+#   - Bridge repo not on GitHub: checkout step fails. Push the bridge repo
+#     or vendor the generator (see step 4 above).
+#   - Empty audit data: workflow succeeds, commits an "empty state" HTML
+#     page. By design.
+#
+# Cost
+#   Free. GitHub Actions minutes are free for public repos and the agentic-
+#   company repo is intended public per the brand thesis.
+
+name: Regenerate audit dashboard
+
+on:
+  # Daily at 04:30 UTC (a quiet hour everywhere; new HTML before workday).
+  schedule:
+    - cron: '30 4 * * *'
+
+  # On push to main that touches audit data or the regeneration script.
+  push:
+    branches: [main]
+    paths:
+      - 'agents/**/raw/audit/**'
+      - 'company/raw/audit/**'
+      - 'scripts/regenerate_audit_dashboard.sh'
+      - '.github/workflows/regenerate-audit-dashboard.yml'
+
+  # Manual trigger from the Actions tab — handy for first run / one-offs.
+  workflow_dispatch:
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    permissions:
+      # We only read this repo; the cross-repo write uses the PAT below.
+      contents: read
+
+    steps:
+      - name: Checkout agentic-company (this repo)
+        uses: actions/checkout@v4
+        with:
+          path: agentic-company
+
+      - name: Checkout agentic-company-bridge
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.BRIDGE_REPO || 'jehlert/agentic-company-bridge' }}
+          path: agentic-company-bridge
+
+      - name: Checkout agentic-company-website
+        uses: actions/checkout@v4
+        with:
+          repository: jehlert/agentic-company-website
+          path: agentic-company-website
+          # Use the PAT so the later push step has write permission.
+          token: ${{ secrets.WEBSITE_REPO_PAT }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install bridge as editable package
+        working-directory: agentic-company-bridge
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install --upgrade pip
+          .venv/bin/pip install -e .
+
+      - name: Regenerate audit dashboard
+        env:
+          AGENTIC_COMPANY_BRIDGE_ROOT: ${{ github.workspace }}/agentic-company-bridge
+          AGENTIC_COMPANY_WEBSITE_ROOT: ${{ github.workspace }}/agentic-company-website
+        run: |
+          bash agentic-company/scripts/regenerate_audit_dashboard.sh
+
+      - name: Commit and push to website repo (if changed)
+        working-directory: agentic-company-website
+        run: |
+          git config user.name "agentic-company-bot"
+          git config user.email "noreply@agentic-company.local"
+          git add public/audit/index.html
+          if git diff --cached --quiet; then
+            echo "No change to public/audit/index.html — skipping commit."
+            exit 0
+          fi
+          # Generated-content commit; no co-author trailer (per repo convention
+          # documented on commit dfcdd40 — the website repo's commit author
+          # is the source-of-truth identity for whoever published).
+          git commit -m "chore(audit): regenerate dashboard $(date -u +%Y-%m-%d)"
+          git push origin main

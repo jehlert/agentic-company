@@ -2,11 +2,12 @@
 type: spec
 title: Spend Ledger — CEO Publication Draft
 owner: cto
-status: draft
+status: published
 version: 0.1
 intended_destination: ../../../../../company/wiki/spend-ledger.md
+published_to: ../../../../../company/wiki/spend-ledger.md
 created: 2026-05-05
-updated: 2026-05-05
+updated: 2026-05-08
 related_specs:
   - ./model-spend-ledger.md
 related_decisions:
@@ -15,7 +16,7 @@ related_decisions:
 related_strategies:
   - ../../../strategies/technology-strategy.md
   - ../../../../../company/wiki/strategies/company-strategy.md
-tags: [spec, ledger, spend, ceo-publishable, draft]
+tags: [spec, ledger, spend, ceo-publishable, published]
 ---
 
 # Spend Ledger — CEO Publication Draft

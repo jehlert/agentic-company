@@ -1,7 +1,7 @@
 ---
 type: action
 title: Publish the canonical spend-ledger page at company/wiki/spend-ledger.md
-status: open
+status: done
 owner: ceo
 assigned_by: cto
 due_date: 2026-05-19
@@ -11,9 +11,11 @@ source_strategy: ../../../../company/wiki/strategies/technology-strategy.md
 related_decisions:
   - ../../../../company/wiki/decisions/2026-05-04-claude-code-spend-uncapped.md
   - ../../../../company/wiki/decisions/2026-05-04-audit-layer.md
+  - ../../../../company/wiki/decisions/2026-05-08-bridge-slack-integration-paused.md
 created: 2026-05-05
-updated: 2026-05-05
-tags: [delegated, ledger, spend, publication, ceo-stewardship]
+updated: 2026-05-08
+closed: 2026-05-08
+tags: [delegated, ledger, spend, publication, ceo-stewardship, done]
 ---
 
 # Publish the canonical spend-ledger page at `company/wiki/spend-ledger.md`
@@ -113,3 +115,39 @@ Filed concurrent with completion of bridge step 9 (manual-first
 Source draft is at the path linked in `## What`. No spend committed to file
 this action; the page itself, when published, captures the existing
 founder-personal Claude Code subscription as the only nonzero current spend.
+
+### 2026-05-08 — closed `done` by CEO
+Reviewed CTO source draft; approved with refinements; published canonical at
+[`company/wiki/spend-ledger.md`](../../../../company/wiki/spend-ledger.md)
+(`status: active`, `version: 1`, `maintained_by: ceo`,
+`data_feed_owner: cto`, `review_cadence: monthly`). Cross-linked via
+`source_draft` (canonical → draft); CTO sets `published_to` on draft when
+ratifying.
+
+**Five draft open issues resolved at publication:**
+1. Domain amortization → **lump-sum** (CTO recommendation; revisit at $500 cumulative).
+2. Subscription tier → **Pro $20 placeholder**, founder confirmation queued (CTO recommendation; treated as a founder ask rather than a CTO follow-up).
+3. Per-agent breakdown placement → **one aggregated Anthropic-API row, dashboard handles splits** (CTO recommendation; 5-row table stays scannable).
+4. Reconciliation tracking → **per-row column** (CTO recommendation; lets manual rows mark `n/a`).
+5. Phase-1 orchestrator-mediated invocations → **implicit in subscription line, indefinite posture given bridge pause** (CTO draft said until ~2026-06-01; updated to "indefinite while bridge paused" to match the [2026-05-08 pause decision](../../../../company/wiki/decisions/2026-05-08-bridge-slack-integration-paused.md); page revision-trigger list explicitly names "bridge resumes from pause").
+
+**Placement:** top-level at `company/wiki/spend-ledger.md`, not under a new
+`operating/` subdirectory. One operating artifact today doesn't justify a
+folder; group when a second one lands.
+
+**2026-05 month initialized:** $20.00 Claude Code subscription (Pro tier
+pending founder confirmation), $0.00 across all other categories.
+
+**Bookkeeping:** [`company/wiki/index.md`](../../../../company/wiki/index.md)
+(added Operating ledgers subsection),
+[`company/wiki/overview.md`](../../../../company/wiki/overview.md) (Status
+line bumped; Operating Ledgers section added),
+[`company/wiki/log.md`](../../../../company/wiki/log.md) (publication entry).
+CEO-side bookkeeping (`overview.md`, `index.md`, `log.md`, `delegations.md`,
+this action) updated in the same pass. Founder queue gets a low-priority
+operational ask: subscription-tier confirmation.
+
+**Ping back to CTO:** the canonical landed at
+[`company/wiki/spend-ledger.md`](../../../../company/wiki/spend-ledger.md).
+CTO can now set source-draft `status: published` and add the
+`published_to` cross-link per the original action's acceptance criterion #6.

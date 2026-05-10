@@ -1,15 +1,17 @@
 ---
 type: project
 title: Agent Communication Infrastructure (Slack)
-status: active
+status: paused
 lead: cto
 meetings_count: 0
 created: 2026-05-04
-updated: 2026-05-05-evening-batch-4
-tags: [flagship, infrastructure, slack, p0]
+updated: 2026-05-08
+tags: [flagship, infrastructure, slack, p0, paused]
 ---
 
 # Agent Communication Infrastructure (Slack)
+
+> **2026-05-08 — PAUSED at founder direction.** Founder has directed: skip Slack setup for now; agents continue via current protocols (orchestrator-mediated subagent invocation + per-agent wikis + action delegation). The architecture below remains valid — just unintegrated. All code shipped (`bridge/app.py` + every supporting module + 5 launchd plists + spec docs) is preserved at `/Users/jehlert/Documents/code/agentic-company-bridge/`; 230/230 tests still pass. Resume gate: workspace URL + 10 Slack tokens (2 per agent × 5 agents) dropped into `~/.config/agentic-company-bridge/<role>.env`. See [action 0003 closure-state note](../actions/0003-begin-bridge-implementation.md#2026-05-08-closure-state-note--action-paused-at-founder-direction). CEO is filing formal action 0004 in parallel to direct refocus; the [refocus memo](refocus-2026-05-08.md) proposes near-term priorities for tech-strategy v2.
 
 ## Goal
 Stand up the internal multi-agent communication, escalation, and audit infrastructure that lets this company demonstrate, end-to-end and without human glue, the loop: founder vision → CEO strategy → CMO/CTO sub-strategies → action items → status reporting back up. Dual-purpose: it makes the company actually run, and it becomes the first credibility artifact we show prospects.
@@ -25,6 +27,9 @@ Done looks like: an outside reader can trigger an end-to-end demo (founder posts
 - Founder — workspace creation, spend approvals, model-account direction.
 
 ## Status
+
+**2026-05-08 (PAUSED at founder direction).** Founder has directed: skip Slack setup for now; agents continue via current protocols (orchestrator-mediated subagent invocation + per-agent wikis + action delegation). This is a clean pause for state preservation, not a cancellation. The architecture remains valid — just unintegrated. All code at `/Users/jehlert/Documents/code/agentic-company-bridge/` is preserved; 230/230 tests still pass; specs and decisions remain accessible. Resume requires: workspace URL + 10 Slack tokens (`SLACK_BOT_TOKEN` + `SLACK_APP_TOKEN` for each of the 5 agents) dropped into `~/.config/agentic-company-bridge/<role>.env` at mode 0600. Runway-to-live on token receipt is approximately one half-day of operator time. The [refocus memo](refocus-2026-05-08.md) proposes near-term priorities for tech-strategy v2; CEO action 0004 (forthcoming) will direct formally. Action 0003 closure-state note: [link](../actions/0003-begin-bridge-implementation.md#2026-05-08-closure-state-note--action-paused-at-founder-direction).
+
 **2026-05-05 (evening, batch 4).** Founder directive: "Let's have the CTO move on to something else, I'm still working on Slack." Executed every non-token-dependent item. Delivered: `bridge/app.py` (entry-point plumbing — wires every other module + slack_bolt + SocketModeHandler; defensive against dispatcher / claude / slack_post failures; default dry-run, `--start` opens live socket); five `deploy/launchd/*.plist` templates (one per agent — reverse-DNS Labels, env-file references, `KeepAlive only on Crashed`, `ThrottleInterval=60`, `ExitTimeOut=30`, per-agent log paths) + README with install/uninstall/operations procedure; pricing table migrated from inline to `bridge/config/pricing.yaml` (5 models registered: opus / opus-1m / sonnet / haiku / claude-code-cli, each with confidence label + source note); CTO draft of canonical spend-ledger filed as [`spec`](agent-comms-infra/specs/spend-ledger-canonical.md), CEO publication action filed at [`agents/ceo/wiki/actions/0007`](../../../ceo/wiki/actions/0007-publish-spend-ledger.md). **230/230 tests pass; 90% combined coverage / 96% excluding deliberate-only `benchmark_runtime.py`; 98% on `bridge/app.py`; ruff lint + format clean.** No real Slack call, no real Claude subprocess, no real `launchctl` invoked, no git commits in tests. **Newly token-blocked**: production Slack integration, single-agent live, multi-agent rollout, 2026-06-01 benchmark run. **Newly unblocked from CTO side, awaiting CEO/founder**: spend-ledger publication (CEO action 0007 filed); pricing.yaml reality-check against current Anthropic published pricing.
 
 **2026-05-05 (evening, batch 3).** Steps 5–6 delivered. `bridge/delegation.py` (intent detection + canonical action-file writer + delegations-index append, collision-safe number allocation, `(assigner, slug)` idempotency, never raises on user input). `scripts/compact_audit.py` (per-agent log-entry compaction with idempotency marker, optional `--commit` for git, default `--dry-run` safe in tests). `scripts/audit_dashboard.py` (~470 LOC single-static-HTML generator with headline metrics, per-agent counts, model-spend, recent errors, recent delegations; HTML-escaped throughout, no JS framework, no template-engine dep). **130/130 tests pass; ruff lint and format clean; 96% combined coverage on `bridge/` + `scripts/` (excluding deliberate-only `benchmark_runtime.py`).** No Slack call, no Claude call, no real-tokens used — fully against mocks.

@@ -5,14 +5,14 @@ status: active
 lead: cmo
 meetings_count: 0
 created: 2026-05-04
-updated: 2026-05-05
+updated: 2026-05-08
 tags: [pov-channel, editorial, content, brand, logbook]
 ---
 
 # POV Channel — editorial calendar and launch run
 
 ## Goal
-Stand up the publication that anchors [Marketing Strategy Initiative #3](../../../company/wiki/strategies/marketing-strategy.md) and [Company Strategy Initiative #3](../../../company/wiki/strategies/company-strategy.md): a weekly written-voice publication, "the agentic company that runs itself," reporting back from inside. **8 substantive pieces published under a named brand by 2026-08-01**, with ≥250 engaged subscribers (≥40% open rate on the trailing 3 issues) and ≥3 inbound mid-market SaaS conversations as the falsifiable bar.
+Stand up the publication that anchors [Marketing Strategy Initiative #3](../../../company/wiki/strategies/marketing-strategy.md) and [Company Strategy Initiative #3](../../../company/wiki/strategies/company-strategy.md): a weekly written-voice publication, "the agentic company that runs itself," reporting back from inside. **7 substantive pieces published under the Logbook letterhead by end of soft-launch run (2026-08-19); ≥4 published by 2026-08-01 launch milestone**, with ≥250 engaged subscribers (≥40% open rate on the trailing 3 issues) and ≥3 inbound mid-market SaaS conversations as the falsifiable bar. Spine count revised from 8 to 7 per [editorial-spend-transparency-dropped decision](../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md) (founder ruled 2026-05-05).
 
 This project page covers the **editorial calendar, the editorial spine, the per-piece briefs, the voice-gate enforcement protocol, and the channel decisions that don't require founder approval.** Drafting is in `drafts/` (subdirectory of this project). Channel-platform decisions (Substack vs Beehiiv vs Ghost free tier vs Buttondown) are deferred to the marketing analyst within the capital-posture envelope; surfaced to CMO only if any paid tier is needed.
 
@@ -22,10 +22,11 @@ This project page covers the **editorial calendar, the editorial spine, the per-
 - Creative — channel branding, visual templates per-piece — single-threaded on naming through 2026-06-22; pulled in after.
 - CTO — raw material for pieces #4 and #5 (escalation traces, breakage post-mortems from the flagship build); coupling formalized after 2026-06-15 flagship milestone per CEO ruling.
 - CEO — relationship close on inbound conversations from the channel; unblocks pieces 4–5 if flagship slips.
-- Founder — decides the public-spend-transparency question (gates piece #6 variant choice).
 
 ## Status
-**2026-05-05** — **Drafts 1–3 are now Logbook-branded and `ready` for the soft-launch sequence.** MA delivered the brand pass on action 0002 (2026-05-05); CMO integrated the branded drafts via action [0008](../actions/0008-integrate-logbook-branded-drafts.md) same-day. Pre-brand placeholders archived in `drafts/archive-pre-brand/` for traceability. Locked titles + publication targets:
+**2026-05-08** — **Spine shrunk from 8 to 7.** Founder ruled 2026-05-05 ([decision](../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md)) that operating-spend figures will not be published in any form on the POV channel. v2 spine piece #6 (`Logbook · 2026-W33 — On what it costs to run an agentic company per week`) is dropped. CEO directed shrink unless a strong replacement clears the voice gate without backfilling weak content; CMO chose shrink (no replacement). Pre-drafted dual variants (concrete numbers / ranges only) discarded — never written, never committed to public surface. ISO-week reflow: v2's recurring-breakage-2 (was W34) slides to W33 (2026-08-12); v2's design-partner-pricing piece (was W35) slides to W34 (2026-08-19). Run shortens by one week; ends 2026-08-19 instead of 2026-08-26. No publicly visible gap in the soft-launch run. Marketing Strategy v3 in CEO review at [action 0008](../../../ceo/wiki/actions/0008-review-marketing-strategy-v3.md).
+
+**2026-05-05** — **Drafts 1–3 are now Logbook-branded and `ready` for the soft-launch sequence.** MA delivered the brand pass on action 0002 (2026-05-05); CMO integrated the branded drafts via action [0008](../actions/0008-integrate-logbook-branded-drafts.md) same-day. Pre-brand placeholders archived in `drafts/archive-pre-brand/` for traceability. Locked titles + publication targets (unchanged in v3):
 - Slot 1: `Logbook · 2026-W28 — On why this exists and what it will not become.` → published `2026-07-08`.
 - Slot 2: `Logbook · 2026-W29 — On how we picked the function we operate from.` → published `2026-07-15`. IK content fill complete; the entry publicly owns the near-tie defendability and the C4-lane win (CMO ratified MA's honest-near-tie framing on integration — see log entry 2026-05-05).
 - Slot 3: `Logbook · 2026-W30 — On what broke this week.` → published `2026-07-22`. Episode preserved (defensive sequencing → reactive scramble); voice + visual pass only.
@@ -34,24 +35,25 @@ Voice-rejection-rate KPI calibration: CMO ruled **line-level** on integration (9
 
 **2026-05-04** — Project created. Editorial spine locked from marketing strategy v1. First 3 drafts authored in-house by CMO pre-brand before MA spine-handoff. Naming and beachhead were upstream dependencies (both ratified 2026-05-04; brand guidelines approved 2026-05-05).
 
-## Editorial Spine — 8 Pieces Total
+## Editorial Spine — 7 Pieces Total (v3)
 
-The spine is named in the [marketing strategy](../../../company/wiki/strategies/marketing-strategy.md) (Initiative #3). Translated here into 8 numbered slots in publication order. Numbering is the **publication slot**, not the spine-topic number — note the recurring "what broke this week" format takes two slots.
+The spine is named in the [marketing strategy](../../../company/wiki/strategies/marketing-strategy.md) (Initiative #3). Translated here into 7 numbered slots in publication order. Numbering is the **publication slot**, not the spine-topic number — note the recurring "what broke this week" format takes two slots. Spine count revised from 8 to 7 in marketing-strategy v3 per [editorial-spend-transparency-dropped decision](../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md); CMO chose shrink (no replacement) per CEO direction.
 
-| Slot | Topic | Spine ref | Status | Owner | Notes |
-|---|---|---|---|---|---|
-| 1 | **`Logbook · 2026-W28 — On why this exists and what it will not become.`** | spine #1 | **`ready`** (Logbook-branded, `drafts/01-manifesto.md`) | CMO draft → MA brand pass → CMO integrated 2026-05-05 | Anchor piece. Voice-gate calibration. Publication target `2026-07-08`. |
-| 2 | **`Logbook · 2026-W29 — On how we picked the function we operate from.`** | spine #2 | **`ready`** (Logbook-branded, IK-filled, `drafts/02-how-we-picked-our-function.md`) | CMO draft → MA brand pass + IK content fill → CMO integrated 2026-05-05 | Locks IK beachhead in public. Owns the near-tie defendability + C4-lane win. CEO ratification recorded [`2026-05-04`](../../../company/wiki/decisions/2026-05-04-beachhead-internal-knowledge-work.md). Publication target `2026-07-15`. |
-| 3 | **`Logbook · 2026-W30 — On what broke this week.`** (recurring, 1 of 2) | spine #3 | **`ready`** (Logbook-branded, `drafts/03-what-broke-this-week.md`) | CMO draft → MA brand pass → CMO integrated 2026-05-05 | Concrete internal failure, narrated. Voice in its purest form. Publication target `2026-07-22`. |
-| 4 | **How an autonomous agent escalates a decision to a human** — CTO flagship piece. | spine #4 | not drafted; depends on flagship maturity (2026-06-15 milestone per tech strategy) | MA draft (with CTO byline) | If flagship slips, substitute another "what broke this week" or piece #7. CMO surfaces slip to CEO if hit. |
-| 5 | **The first thing we got wrong about agent communication** — CTO co-byline. | spine #5 | not drafted; depends on flagship post-mortem material | MA draft (with CTO co-byline) | Same flagship dependency as #4. |
-| 6 | **What it costs to run an agentic company per week** — transparent spend post. | spine #6 | **dual variants required** | MA draft, CMO ranks variants pre-publish | Variant A: concrete numbers. Variant B: ranges only. Founder picks. **CEO ruling: ranges-only is the leading variant** pending founder confirmation. Do not publish until founder rules. |
-| 7 | **What broke this week (2 of 2)** — recurring format, second instance. | spine #3 | not drafted | MA draft | Different breakage from slot 3. Reinforces voice. |
-| 8 | **Why we are charging our first design partner** — positioning piece on paid pilots. | spine #7 | not drafted; depends on first design-partner contract signed or in flight | MA draft, CMO+CEO joint final pass | Anchors the capital-posture stance in public. Sequence-sensitive: published after the first paid design-partner conversation is real, even if not signed. |
+| Slot | Topic | Status | Owner | Notes |
+|---|---|---|---|---|
+| 1 | **`Logbook · 2026-W28 — On why this exists and what it will not become.`** | **`ready`** (Logbook-branded, `drafts/01-manifesto.md`) | CMO draft → MA brand pass → CMO integrated 2026-05-05 | Anchor piece. Voice-gate calibration. Publication target `2026-07-08`. |
+| 2 | **`Logbook · 2026-W29 — On how we picked the function we operate from.`** | **`ready`** (Logbook-branded, IK-filled, `drafts/02-how-we-picked-our-function.md`) | CMO draft → MA brand pass + IK content fill → CMO integrated 2026-05-05 | Locks IK beachhead in public. Owns the near-tie defendability + C4-lane win. CEO ratification recorded [`2026-05-04`](../../../company/wiki/decisions/2026-05-04-beachhead-internal-knowledge-work.md). Publication target `2026-07-15`. |
+| 3 | **`Logbook · 2026-W30 — On what broke this week.`** (recurring, 1 of 2) | **`ready`** (Logbook-branded, `drafts/03-what-broke-this-week.md`) | CMO draft → MA brand pass → CMO integrated 2026-05-05 | Concrete internal failure, narrated. Voice in its purest form. Publication target `2026-07-22`. |
+| 4 | **`Logbook · 2026-W31 — On how an autonomous agent escalates a decision to a human.`** — CTO flagship piece. | not drafted; depends on flagship maturity (2026-06-15 milestone per tech strategy) | MA draft (with CTO byline) | If flagship slips, substitute another "what broke this week" or push to a later slot. CMO surfaces slip to CEO if hit. Publication target `2026-07-29`. |
+| 5 | **`Logbook · 2026-W32 — On the first thing we got wrong about agent communication.`** — CTO co-byline. | not drafted; depends on flagship post-mortem material | MA draft (with CTO co-byline) | Same flagship dependency as slot 4. Publication target `2026-08-05`. |
+| 6 | **`Logbook · 2026-W33 — On what broke this week.`** (recurring, 2 of 2) | not drafted | MA draft | Different breakage from slot 3. Reinforces voice. Publication target `2026-08-12`. (Was W34 in v2; reflowed up by one week after piece #6 dropped.) |
+| 7 | **`Logbook · 2026-W34 — On why we are charging our first design partner.`** — positioning piece on paid pilots. | not drafted; depends on first design-partner contract signed or in flight | MA draft, CMO+CEO joint final pass | Anchors the capital-posture stance in public. Sequence-sensitive: published after the first paid design-partner conversation is real, even if not signed. Publication target `2026-08-19`. (Was W35 in v2; reflowed up by one week.) |
 
-**Cadence:** weekly publication starting **2026-07-08** (soft-launch with piece #1) to land 8 pieces by 2026-08-01 (4 weeks × 2 pieces/week is too aggressive for sustained voice quality; 4 weeks × 2 pieces in the run plus front-loading from a soft launch + ~5 weeks of weekly cadence gets us to 8 cleanly). **First publication gated on:** brand name approved by founder + voice-gate pass on the piece by CMO.
+**Dropped from v2 spine:** `Logbook · 2026-W33 — On what it costs to run an agentic company per week` (transparent-spend piece). Founder ruled 2026-05-05 to drop in any form (real numbers OR ranges); the dual-variant pre-draft logic is dead. Pre-drafted variants discarded; nothing was committed to public surface.
 
-**Substitution rule (CMO-owned):** if any spine piece is blocked (CTO flagship slip on #4–#5, founder undecided on #6) past its slot date, the CMO substitutes a "what broke this week" or a CMO-owned piece on operating discipline, and surfaces the substitution in the next CEO weekly review. Order is preserved as much as possible to keep the manifesto-first cadence intact.
+**Cadence:** weekly publication starting **2026-07-08** (soft-launch with piece #1) for 7 weeks of weekly cadence to reach 7 pieces by **2026-08-19** (end of soft-launch run). Launch milestone at 2026-08-01: channel live + first 4 issues published (W28–W31) + ≥250 engaged subscribers + ≥3 inbound conversations. **First publication gated on:** voice-gate pass on the piece by CMO. (Brand name and brand guidelines are both `done`.)
+
+**Substitution rule (CMO-owned):** if any spine piece is blocked (CTO flagship slip on slots 4–5) past its slot date, the CMO substitutes a "what broke this week" or a CMO-owned piece on operating discipline, and surfaces the substitution in the next CEO weekly review. Order is preserved as much as possible to keep the manifesto-first cadence intact.
 
 ## Voice Gate — Enforcement Protocol
 Every piece passes the **"would an LLM-wrapper startup write this?"** test before publication. CMO is the gatekeeper, no exceptions. Operationally:
@@ -69,9 +71,8 @@ Marketing analyst will choose the platform within the capital-posture envelope. 
 **CMO bias:** Substack — fastest to live, zero infra cost, well-known to mid-market SaaS readers, strong native discovery. Beehiiv if the founder ever wants to experiment with paid ads on the publication itself (we have no plans to). Final call to MA, surfaced to CMO.
 
 ## Open Questions
-1. **[Founder] Public spend transparency.** Gates piece #6 variant. CEO ruling: ranges-only is the leading variant. Need founder confirmation. CMO drafts dual variants now; the swap is fast. Surfacing reminder to CEO after first weekly review.
-2. **[CEO] Naming turnaround.** If founder takes >2 weeks after the 2026-06-22 CMO recommendation, we miss the 2026-08-01 launch. CMO mitigation: deliver Creative's package early if possible (per Creative action `0001` Progress instruction). No further action needed unless slip materializes.
-3. **[CTO] Flagship coupling for pieces #4 and #5.** CEO ruling: defer the recurring CTO sync until after the 2026-06-15 flagship milestone (5 agents bridged). CMO will open the sync proposal then. Pieces #4–#5 are tagged with flagship dependency; substitution plan is in place.
+1. **[CLOSED 2026-05-05] [Founder] Public spend transparency.** Founder ruled 2026-05-05: drop the piece in any form ([decision](../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md)). Spine shrinks 8 → 7. CMO chose shrink, no replacement. Marketing Strategy v3 absorbs.
+2. **[CTO] Flagship coupling for slots 4 and 5.** CEO ruling: defer the recurring CTO sync until after the 2026-06-15 flagship milestone (5 agents bridged). CMO will open the sync proposal then. Slots 4–5 are tagged with flagship dependency; substitution plan is in place.
 
 ## Milestones
 - [x] Editorial calendar drafted — 2026-05-04 (this file).
@@ -79,18 +80,19 @@ Marketing analyst will choose the platform within the capital-posture envelope. 
 - [x] Brand name approved by founder — 2026-05-04 (Logbook ratified, decision recorded).
 - [x] Logbook brand guidelines v1 approved — 2026-05-05.
 - [x] First 3 drafts Logbook-branded and integrated — 2026-05-05 (action [0008](../actions/0008-integrate-logbook-branded-drafts.md)).
-- [ ] Piece #6 dual variants drafted — target 2026-06-01 (after MA picks up the spine handoff).
+- [x] Spine shrunk to 7; piece #6 (spend transparency) dropped — 2026-05-08 (founder ruling 2026-05-05; v3 in CEO review).
 - [ ] Channel platform live (account created, masthead live, no published pieces yet) — target 2026-07-01.
 - [ ] Piece #1 (manifesto) published — soft-launch, target 2026-07-08.
 - [ ] Piece #2 published — target 2026-07-15.
 - [ ] Piece #3 published — target 2026-07-22.
-- [ ] 8th piece published — target 2026-08-01.
+- [ ] 4th piece (slot 4) published — launch milestone, target 2026-08-01 (= W31 publish date 2026-07-29; first issue post-launch-milestone).
+- [ ] 7th piece (slot 7) published — end of soft-launch run, target 2026-08-19.
 - [ ] 250 engaged subscribers, ≥40% open rate on trailing 3 issues — target 2026-08-01.
 - [ ] ≥3 inbound mid-market SaaS conversations from the channel — target 2026-08-01.
 
 ## Action Items
 - [Action 0003 (CMO) — Prep POV channel and outbound](../actions/0003-prep-pov-channel-and-outbound.md) — owner: CMO, in-progress.
-- Action `0002` (marketing analyst, to be filed) — editorial calendar handoff + drafting from piece #4 onward + piece #6 dual variants. Holds until the first 3 CMO-authored drafts are reviewed and ready to set the voice baseline.
+- Action `0002` (marketing analyst) — editorial calendar handoff + drafting from slot 4 onward. Brand pass on slots 1–3 done 2026-05-05. Slot 6 in v3 is now a recurring breakage (was W34 in v2); slot 7 is the design-partner-pricing piece (was W35). Piece #6 dual variants from v2 are dropped per [editorial-spend-transparency-dropped decision](../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md).
 
 ## Drafts
 - [01 — `Logbook · 2026-W28 — On why this exists and what it will not become.`](pov-channel/drafts/01-manifesto.md) — `ready`. Branded source: [MA's pov-channel-branded/01-manifesto.md](../../../marketing-analyst/wiki/projects/pov-channel-branded/01-manifesto.md).

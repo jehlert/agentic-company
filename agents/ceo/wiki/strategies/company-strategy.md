@@ -9,10 +9,11 @@ published_to: ../../../../company/wiki/strategies/company-strategy.md
 source_draft: null
 reviewed_by: [ceo]
 last_reviewed: 2026-05-04
+last_amended: 2026-05-08
 review_cadence: monthly
 depends_on: []
 created: 2026-05-04
-updated: 2026-05-04
+updated: 2026-05-08
 tags: [foundational, bootstrap]
 ---
 
@@ -46,10 +47,13 @@ This is a hard constraint, not a footnote. **Self-funded plus revenue-funded; no
 **Specific enough to be wrong:** if the scan does not produce a defended single-function recommendation by 2026-06-15, the CMO's strategy is not working. If we ratify a function and it generates zero qualified inbound interest after 6 weeks of targeted CMO output, we re-pick.
 **Action:** CMO delivers scan memo by 2026-06-08; CEO ratifies in a beachhead decision recorded under `company/wiki/decisions/` by 2026-06-15.
 
-### 2. Build the agent-comms-infrastructure flagship — first cut by 2026-07-01
+### 2. Ship the technology platform that makes the company demonstrably agentic-native — Logbook web presence live by 2026-06-15; bridge flagship paused, resumable on founder direction
 **Owner:** CTO.
-**What:** Internal multi-agent communication, escalation, and audit infrastructure. Dual-purpose: (a) it makes our own company actually run, and (b) it becomes the first credible artifact we can show prospects ("here is what we built to run ourselves"). Operationally lean by capital-posture mandate: prefer existing orchestrators, queues, and observability tooling over bespoke builds.
-**Specific enough to be wrong:** by 2026-07-01 we should be able to demonstrate an end-to-end internal workflow (founder vision → CEO strategy → CMO/CTO sub-strategies → action items → status reporting back up) with full audit trail and zero human intervention beyond founder approvals. If we cannot, the technology strategy is not working. Additional kill: if total flagship-related spend exceeds the founder-approved envelope without a paying design partner committed, the CTO must replan toward cheaper components.
+**What:** A two-track commitment under [technology strategy v2 (canonical)](../../../../company/wiki/strategies/technology-strategy.md). **Track A — near-term, P0:** the Logbook web presence (Cloudflare Pages + Astro under the v1 brand), live by 2026-06-15 to support the [marketing strategy v3](../../../../company/wiki/strategies/marketing-strategy.md) editorial soft-launch on 2026-07-08; the email/newsletter path on Substack v1 by 2026-07-08 sending. This is the credibility wedge in the current window: the editorial channel ships under the brand we picked on real infrastructure. **Track B — paused, resumable:** the agent-communication infrastructure (per-agent Slack apps + custom Python bridge + git-based audit layer) was on a 2026-07-01 first-cut path through 2026-05-08; per [founder directive 2026-05-08](../../../../company/wiki/decisions/2026-05-08-bridge-slack-integration-paused.md) the Slack-integration phase is paused, the workspace setup commitment stood down, and agents continue via current protocols (orchestrator-mediated invocation + per-agent wikis + canonical action delegation). The five underlying architectural decisions all stand `active`; ~230 tests passing on local-only bridge code. Founder retains the option to resume at any point.
+
+Operationally lean by capital-posture mandate: prefer existing services, free tiers, and proven open-source tooling over bespoke builds — every spend ask routed through the CEO with defended ROI.
+
+**Specific enough to be wrong:** by 2026-06-15 the Logbook site is live at a free-tier static-host URL, styled to v1 brand guidelines, with the issue template round-tripping a markdown file. By 2026-07-08 issue #1 of the editorial channel ships under brand on real infrastructure. If either date slips, the technology strategy is not working and we replan within one week. The bridge resumption-readiness KPI (230/230 tests passing on local-only code) is preserved indefinitely while paused; if the test suite ever breaks while paused, that is a regression-cleanup action — the architecture is meant to be resumable on demand. Additional kill: if total platform-related spend exceeds the founder-approved envelope without a paying design partner committed, the CTO must replan toward cheaper components.
 
 ### 3. Establish public credibility before we have a product — POV channel live by 2026-08-01
 **Owner:** CMO.
@@ -72,7 +76,7 @@ Early-stage, so most are leading indicators. We will harden these as the product
 - **Beachhead clarity** — qualitative (vague vs. defended) → defended single-function recommendation memo from CMO + CEO ratification — by 2026-06-15.
 - **Internal agentic workflow audit-completeness** — 0% → 100% of CEO/CMO/CTO actions traceable end-to-end with no manual gluing — by 2026-07-01.
 - **Spend discipline** — cumulative founder-approved external spend tracked monthly; zero unapproved spend, ongoing.
-- **Public POV output** — 0 → 8 published pieces under a named brand — by 2026-08-01.
+- **Public POV output** — 0 → 7 published pieces under the Logbook letterhead by 2026-08-19 (end of soft-launch run); ≥4 by 2026-08-01 (launch milestone). Spine count revised from 8 to 7 per [editorial-spend-transparency-dropped decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md); date framework split per [marketing strategy v3](../../../../company/wiki/strategies/marketing-strategy.md).
 - **Engaged inbound signal** — 0 → 250 newsletter subscribers + ≥3 inbound conversations from mid-market SaaS — by 2026-08-01.
 - **Design-partner pipeline** — 0 → 5 qualified mid-market SaaS conversations — by 2026-09-15.
 - **Design partner signed (paid where possible)** — 0 → 1 signed, with non-zero contract value preferred — by 2026-09-30.
@@ -102,6 +106,23 @@ These will be resolved in execution and recorded as decisions when material.
 
 ## Review History
 Append-only. Newest at top.
+
+### 2026-05-08 — CEO (v3 — in-place amendment: Initiative #2 wording + POV-output KPI text)
+In-place amendment, no version bump. Two pieces of canonical text edited to keep the strategy truthful against current reality without re-deciding any directional commitment.
+
+**Trigger.** Convergent inputs landed 2026-05-08 from the technology-strategy v2 review and the marketing-strategy v3 review:
+- The [bridge-slack-integration-paused decision](../../../../company/wiki/decisions/2026-05-08-bridge-slack-integration-paused.md) (founder, 2026-05-08) made Initiative #2's "first cut by 2026-07-01" wording stale. CTO's v2 review surfaced this explicitly as a date-coherence ask.
+- Marketing v3 (CMO, in-review on 2026-05-08, approved and promoted same day) shrank the editorial spine from 8 to 7 pieces and exposed a temporal inconsistency in the company-strategy KPI text — `0 → 8 by 2026-08-01` was never achievable at weekly cadence; only W28–W31 (4 issues) are publishable by 2026-08-01.
+
+**Changes (mirrored on canonical):**
+- Initiative #2 wording: was "Build the agent-comms-infrastructure flagship — first cut by 2026-07-01." Now "Ship the technology platform that makes the company demonstrably agentic-native — Logbook web presence live by 2026-06-15; bridge flagship paused, resumable on founder direction." Restructured as Track A (near-term Logbook web + email/newsletter, P0) and Track B (paused bridge with five architectural decisions intact and ~230 tests passing).
+- KPI text: `Public POV output — 0 → 8 published pieces under a named brand by 2026-08-01` becomes `Public POV output — 0 → 7 published pieces under the Logbook letterhead by 2026-08-19; ≥4 by 2026-08-01 (launch milestone)`.
+
+**Version handling: in-place. No bump.** v3 stays. Substantive content of v3 (Capital Posture, Initiatives #1, #3, #4, #5; full KPI list; Dependencies; Open Questions) unchanged. Wedge, beachhead, traction clock, capital posture all untouched. v4 over a date wording and a count line would over-format the call; same precedent as the 2026-05-05 voice-rejection-rate KPI calibration on marketing v2 canonical. `last_amended: 2026-05-08` added to frontmatter on both canonical and source draft.
+
+**No new founder asks from this amendment.** The reframings are downstream of two already-founder-ratified decisions; the in-place amendment is fully within CEO authority.
+
+**Published 2026-05-08 — amendment landed on canonical at [`company/wiki/strategies/company-strategy.md`](../../../../company/wiki/strategies/company-strategy.md).**
 
 ### 2026-05-04 — CEO (v3 — Capital Posture amendment, Claude Code carve-out)
 Founder answered queue item #6 on 2026-05-04 with: "we can spend what we need to on claude code, the cto should start programming." Two-line amendment:

@@ -1,0 +1,21 @@
+{
+  "$comment": [
+    "Project-local Claude Code settings.",
+    "PostToolUse hook on Task tool implements the Initiative 4 Day-1 audit slice.",
+    "See agents/cto/wiki/projects/initiative-4-orchestrator-side-channel/ for context."
+  ],
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/jehlert/Documents/code/agentic-company-bridge/.venv/bin/python /Users/jehlert/Documents/code/agentic-company-bridge/bridge/scripts/orchestrator_audit.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

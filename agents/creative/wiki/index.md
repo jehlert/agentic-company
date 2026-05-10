@@ -13,6 +13,10 @@ _(none yet)_
   - [Candidate 02 — Logbook](projects/naming/candidate-02-logbook.md) — primary recommendation; **ratified as corporate name 2026-05-04**.
   - [Candidate 03 — Quartermaster](projects/naming/candidate-03-quartermaster.md)
   - [Candidate 04 — Postmortem](projects/naming/candidate-04-postmortem.md) — alternate; foreclosed by founder ruling.
+- **[Launch-Critical Artifact Directions](projects/launch-critical-artifacts.md)** — three direction documents for the load-bearing pixel artifacts (wordmark SVG, OG card template, favicon set). In CMO review under [action 0011](../../cmo/wiki/actions/0011-review-launch-critical-artifact-directions.md), due 2026-05-22.
+  - [Wordmark SVG direction](projects/launch-critical-artifacts/wordmark-svg-direction.md)
+  - [OG card template direction](projects/launch-critical-artifacts/og-card-template-direction.md)
+  - [Favicon refinement direction](projects/launch-critical-artifacts/favicon-refinement-direction.md)
 
 ## Actions
 - [0001 — Naming and brand-stance candidates](actions/0001-naming-and-brand-stance.md) — assigned by CMO; status: in-review.
@@ -21,6 +25,7 @@ _(none yet)_
 ## Outgoing Delegations
 - [Review naming and brand-stance candidate slate](../../cmo/wiki/actions/0005-review-naming-and-brand-stance.md) — owner: cmo, due: 2026-06-22.
 - [Review Logbook brand guidelines (v1)](../../cmo/wiki/actions/0007-review-brand-guidelines.md) — owner: cmo, due: 2026-06-29.
+- [Review launch-critical artifact directions](../../cmo/wiki/actions/0011-review-launch-critical-artifact-directions.md) — owner: cmo, due: 2026-05-22.
 
 ## People & Agents
 _(none yet)_

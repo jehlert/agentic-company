@@ -4,169 +4,223 @@ title: Technology Strategy
 owner: cto
 parent_strategy: company-strategy.md
 status: active
-version: 1
+version: 2
 published_to: null
 source_draft: ../../../agents/cto/wiki/strategies/technology-strategy.md
 reviewed_by: [ceo]
-last_reviewed: 2026-05-04
+last_reviewed: 2026-05-08
 review_cadence: monthly
-depends_on: [company-strategy.md]
+depends_on:
+  - company-strategy.md
+  - marketing-strategy.md
+  - ../decisions/2026-05-08-bridge-slack-integration-paused.md
+  - ../decisions/2026-05-04-company-name-logbook.md
+  - ../decisions/2026-05-04-beachhead-internal-knowledge-work.md
+  - ../decisions/2026-05-04-slack-as-substrate.md
+  - ../decisions/2026-05-04-per-agent-identity.md
+  - ../decisions/2026-05-04-bridge-runtime.md
+  - ../decisions/2026-05-04-audit-layer.md
+  - ../decisions/2026-05-05-bridge-architecture-affirmed.md
 created: 2026-05-04
-updated: 2026-05-04
-tags: [foundational, bootstrap, infrastructure, flagship]
+updated: 2026-05-08
+tags: [foundational, infrastructure, logbook, hosting, website, refocus]
 ---
 
 # Technology Strategy
 
 ## North Star
-Technology exists here to do two jobs and only two jobs: **(1) make this agentic company actually run end-to-end with a clean audit trail and zero human intervention beyond founder approvals, and (2) become the credibility artifact we show prospects when we claim to be agentic-native.** Every technology choice is judged against those two outcomes plus the binding capital posture (self-funded + revenue-funded, no external capital). The default disposition is **buy/reuse the boring, proven thing** and only build where the gap is real and the differentiation matters. We are not in the business of reinventing infrastructure; we are in the business of demonstrating that a small set of off-the-shelf parts, wired together carefully and observed honestly, can run a real company.
+Technology exists here to do two jobs and only two jobs: **(1) make this agentic company actually run end-to-end with a clean audit trail and zero human intervention beyond founder approvals, and (2) become the credibility artifact we show prospects when we claim to be agentic-native.** Every technology choice is judged against those two outcomes plus the binding capital posture (self-funded + revenue-funded, no external capital). The default disposition is **buy/reuse the boring, proven thing** and only build where the gap is real and the differentiation matters.
+
+Under v2, the credibility artifact the company most needs to ship between now and 2026-08-01 is **the Logbook website** — the public surface where the editorial channel publishes the operating record of an agentic company. The Slack-integration phase of the agent-comms flagship is paused at founder direction (2026-05-08); its architecture and code remain canonical and resumable. The CTO's near-term cycles refocus onto Logbook's web presence, the email path that the editorial channel needs, and — conditional on a 2026-05-15 scoping-doc gate — repurposing the paused bridge's audit/ledger/dashboard as an orchestrator-side observability channel that gives Logbook a public operating dashboard from day one.
 
 ## Current State
-- **Phase 1 stack today:** Claude Code as the agent runtime, a markdown+git wiki as the persistence layer, an orchestrator-mediated meeting protocol, the founder's local machine as the only "production" environment. No live services, no public surface, no monitoring, no costs beyond model spend on the founder's existing Claude account.
-- **What works:** the wiki schema, the strategy-promotion lifecycle, action delegation, and the principle that "every change is logged" already give us a partial audit trail today. Lean on it.
-- **What does not yet exist:** (a) a multi-agent communication substrate that is not the orchestrator (Slack flagship), (b) per-agent identity outside Claude Code's subagent definitions, (c) any observability beyond grep-the-wiki, (d) hosted infrastructure for a website, marketing email, or public POV channel, (e) a model-spend ledger.
-- **Constraints from company strategy v2:** 12-month traction clock to 2027-05-04; flagship first cut due 2026-07-01 (non-negotiable); no external capital; hybrid future business model.
+Honest assessment.
+
+- **Phase 1 stack today:** Claude Code as the agent runtime, a markdown+git wiki as the persistence layer, an orchestrator-mediated meeting protocol, and the founder's local machine as the only "production" environment. Per [founder directive 2026-05-08](../decisions/2026-05-08-bridge-slack-integration-paused.md), this is also the **operating** stack for the foreseeable future.
+- **Bridge work paused, not failed.** The `agentic-company-bridge` repo ships the local-only Slack-bridge surface against a mock event source: 9 modules + 5 launchd plists + `pricing.yaml` + spec docs. **230/230 tests pass; 96% coverage; lint clean.** The remaining work is Slack-integration (token-gated). Resumption is approximately one half-day of operator time given the founder executes Parts B+C+D of the workspace-setup walkthrough.
+- **Company name locked: Logbook.** Per [company-name-logbook decision](../decisions/2026-05-04-company-name-logbook.md). The web presence we stand up under v2 is `Logbook`, not a placeholder name. Voice posture is watch-officer / bookkeeper register; brand guidelines are at v1 in Creative's wiki.
+- **Beachhead locked: Internal Knowledge Work for mid-market SaaS Heads of Ops / Chiefs of Staff.** Per [beachhead-internal-knowledge-work decision](../decisions/2026-05-04-beachhead-internal-knowledge-work.md). Logbook's public site is the first surface that articulates this audience and wedge.
+- **Editorial calendar drives the date.** Per [marketing strategy v3 (canonical)](marketing-strategy.md), the POV channel soft-launches **2026-07-08 (W28)** with issue #1 `Logbook · 2026-W28 — On why this exists and what it will not become`. The site must be live and styled before the CMO needs to publish.
+- **What does not yet exist:** (a) any public web surface, (b) a newsletter/email send path, (c) a domain registration, (d) any observability for the orchestrator-mediated turns now operating the company.
+- **What works and is undervalued:** the wiki schema, the strategy-promotion lifecycle, action delegation, "every change is logged." The orchestrator-mediated protocol has produced 13+ active decisions, three published top-line strategies, and a running cross-functional action set. The bridge would have made this faster and more visible; its absence does not block the company from running.
+- **Constraints that still bind:** 12-month traction clock to 2027-05-04; no external capital; hybrid future business model — infrastructure must support consulting, retainers, or a productized platform without a rewrite.
 
 ## Spend Posture
-This section is binding on every initiative below.
+Binding on every initiative below.
 
-- **Default: free or already-paid-for.** Claude Code is in use; the founder's existing Claude subscription covers model spend for current agent runs. Git + GitHub free tier covers the wiki. The orchestrator is free. We start nothing else paid without a recorded founder decision.
+- **Default: free or already-paid-for.** Claude Code is uncapped per [claude-code-spend-uncapped decision](../decisions/2026-05-04-claude-code-spend-uncapped.md). Git + GitHub free tier covers the wiki. Cloudflare Pages free tier covers the website. We start nothing else paid without a recorded founder decision.
 - **Build vs. buy bias:** hard toward buy/reuse for everything not strategically differentiating. Build only where (a) no off-the-shelf option fits the audit-trail contract, or (b) the build itself is a future product surface we want to own.
 - **Spend-ask discipline:** every paid-tooling proposal goes to the CEO as a one-page memo with: ask, defended ROI against a named initiative deadline, the cheaper alternative considered and why it loses, the kill criterion if spend exceeds value. CEO surfaces to founder. **Spend begins only after the decision is recorded in `company/wiki/decisions/`.**
-- **Model-spend ledger:** by 2026-06-15 we instrument a lightweight tracker (Anthropic API/console export → wiki page) so we can defend the company-strategy spend-discipline KPI. Initially manual; automate only if the manual cost exceeds 30 minutes/week.
-- **Flagship-specific kill (inherited from company strategy):** if total flagship-related spend exceeds the founder-approved envelope without a paying design partner committed, replan toward cheaper components.
+- **Model-spend ledger:** published canonical at [`company/wiki/spend-ledger.md`](../spend-ledger.md) v1 active 2026-05-08. Maintained by CEO; data feed by CTO.
+- **Near-term spend asks expected under v2:** domain registration ($10–15/year, founder-approval ask, not gating for 2026-07-08, deferred to ~2026-06-22 per CEO ruling). Newsletter platform paid tier (~$50/mo Substack custom-domain or equivalent) deferred until founder approves the domain. Workspace email deferred until first design-partner conversation. **No flagship-substrate spend** — the bridge stays paused; no Slack Pro tier ask in this window.
 
 ## Initiatives
 
-### 1. Agent Communication Infrastructure flagship — first cut by 2026-07-01 [P0]
-**Owner:** CTO. **Status:** scoping.
+### 1. Agent Communication Infrastructure flagship — **PAUSED, resumable on founder direction**
+**Owner:** CTO. **Status:** paused 2026-05-08.
 
-**What.** Stand up the internal multi-agent communication, escalation, and audit infrastructure that lets this company demonstrate, end-to-end and without human glue: founder vision → CEO strategy → CMO/CTO sub-strategies → action items → status reporting back up. Dual-purpose: it makes us run, and it becomes the first credible artifact we show prospects.
+**Pause framing.** Per [bridge-slack-integration-paused decision](../decisions/2026-05-08-bridge-slack-integration-paused.md), the Slack-integration phase of the flagship is paused, not cancelled. The architecture is correct; its execution is paused. The five canonical bridge decisions ([slack-as-substrate](../decisions/2026-05-04-slack-as-substrate.md), [per-agent-identity](../decisions/2026-05-04-per-agent-identity.md), [bridge-runtime](../decisions/2026-05-04-bridge-runtime.md), [audit-layer](../decisions/2026-05-04-audit-layer.md), [bridge-architecture-affirmed](../decisions/2026-05-05-bridge-architecture-affirmed.md)) all stand `active`.
 
-**Substrate decision (CEO-set, 2026-05-04):** **Slack** is the sanctioned substrate. No formal substrate eval required. Pre-authorized fallback to Discord at the 2026-06-15 single-agent-bridge milestone if Slack fails. See [`decisions/2026-05-04-slack-as-substrate.md`](../decisions/2026-05-04-slack-as-substrate.md).
+**What is preserved.** All bridge code at `/Users/jehlert/Documents/code/agentic-company-bridge/`. **230/230 tests passing; 96% combined coverage; lint and format clean.** Hermetic test suite (no real Slack call, no real Claude subprocess, no token use). Modules: `bridge/{config,audit,ledger,slack_handler,claude_runtime,delegation,app}.py`; scripts: `compact_audit.py`, `audit_dashboard.py`, `benchmark_runtime.py`; deploy: 5 per-agent `launchd` plists; config: `bridge/config/pricing.yaml`.
 
-**Scope — in.**
-- A Slack-based communication substrate supporting per-agent identities, channels, threaded conversations, at-mentions across CEO/CMO/CTO/marketing-analyst/creative.
-- A bridge that lets each agent's Claude Code (or Claude Agent SDK) session post to and read from Slack as that agent's identity.
-- An audit-trail layer: every cross-agent message and every founder approval captured into `company/wiki/log.md` (CEO-stewarded) or the relevant agent's `wiki/log.md`, with a stable link back to the source thread.
-- A migration plan from Phase 1 (orchestrator-mediated) to Phase 2 (substrate-mediated) such that wiki pages and action delegation continue to work unchanged.
-- A demonstrable end-to-end run on or before 2026-07-01: founder posts a directive, CEO drafts strategy, CMO/CTO act, audit trail reviewable by an outside reader without help.
+**Resumption path.** Approximately one half-day of operator time given (a) the founder finishes the [Thinktanktech workspace setup](../../../agents/cto/wiki/projects/agent-comms-infra/founder-actions/slack-workspace-setup.md) Parts B+C+D and (b) drops the 10 Slack tokens (`SLACK_BOT_TOKEN` + `SLACK_APP_TOKEN` per agent × 5) into `~/.config/agentic-company-bridge/<role>.env` at mode 0600. No re-decision required.
 
-**Scope — out (for v1).** Customer-facing surfaces. Real-time voice / video. Proactive monitoring of agent "health" beyond logging. Replacement of git+wiki as the persistence layer.
+**Architecture sketch (preserved from v1).** Communication substrate (Slack, free tier first); per-agent Slack apps (one app per agent); Python bridge per agent (`bridge/app.py`, supervised by `launchd`); audit layer on git (JSONL append + nightly compaction into `wiki/log.md`); action-delegation interop; founder-approval interop (`#founder-asks` channel).
 
-**Architecture (frozen at this version).**
-1. **Substrate — Slack.** Workspace owned by the founder (founder must create; founder action, $0). Per-agent Slack apps (one app per agent) for clean identity. Channels: `#exec`, `#marketing`, `#eng`, `#general`, `#founder-asks`, `#audit`. Free tier first; Pro tier (~$45/mo for 5 agents) only if free-tier limits force it and the founder approves.
-2. **Bridge.** A small Python (or TypeScript) process per agent: subscribes to channels via Slack Socket Mode/Events API, invokes the agent's Claude Code/Agent SDK runtime with the inbound message, posts the response back as that agent's identity. Hosted initially on the founder's local machine; Phase 2 to a single small VM if always-on becomes blocking (founder-approval ask).
-3. **Audit layer.** Every inbound and outbound message appended to a structured log (JSONL in `company/raw/audit/` or per-agent `wiki/raw/`). Nightly compaction step posts a human-readable summary into `wiki/log.md`. The wiki remains canonical; Slack is the conversation medium.
-4. **Action-delegation interop.** When agent A delegates to agent B in-thread, the bridge writes the canonical action file into `agents/<B>/wiki/actions/` per the existing protocol; the thread links to the action file.
-5. **Founder-approval interop.** Founder asks (spend, hiring, material strategy) flow through `#founder-asks`. CEO is the only agent that posts there. The bridge captures the founder's reply and the CEO commits the decision file to `company/wiki/decisions/`. Without that commit, no spend.
+**Latent fallback.** If on resumption the substrate choice has changed, the v1 fallback to Discord stands without re-decision per the [slack-as-substrate decision](../decisions/2026-05-04-slack-as-substrate.md).
 
-**Build vs. buy disposition (each major component).**
-- **Substrate — BUY (Slack free tier, Pro on need).** Decision recorded.
-- **Per-agent identity — BUY (Slack apps).** One app per agent; no cost.
-- **Bridge runtime — BUILD (thin glue).** ~200–500 LOC per agent, templated. Supervised by `systemd` or `launchd`, restartable.
-- **Bridge hosting — BUY/REUSE.** Phase 1: founder's local machine (free). Phase 2: ~$5–10/mo VM if always-on becomes blocking. Founder approval required.
-- **Audit layer — BUILD on top of git.** The wiki is git-versioned; we append JSONL and run a compaction job. The audit trail *is* the product story.
-- **Action-delegation — REUSE.** Existing protocol stands.
+**No KPIs while paused.** The 2026-07-01 demo date does not bind under v2. The audit-trail-completeness KPI inherited from the company strategy survives the pause but is met under Initiative 4 (conditional) rather than via Slack-integrated bridge audit.
 
-**Milestones.**
-- **2026-05-18:** project page stood up at `agents/cto/wiki/projects/agent-comms-infra.md` with architecture frozen and per-component build-vs-buy decision drafts filed to the CEO.
-- **2026-06-01:** Slack workspace setup plan handed to founder (exact human steps); per-agent identity model decided and recorded as a decision; channel topology finalized; bridge prototype talking Slack ↔ Claude Code for one agent (CTO) on local host.
-- **2026-06-15:** all five agents bridged. Action delegation works in-thread. Audit log compaction job runs nightly. Model-spend ledger live.
-- **2026-07-01 [non-negotiable]:** end-to-end demo run by an outside reader. Founder-asks channel and decision-recording loop validated against a real spend ask. Migration from Phase 1 orchestrator complete; orchestrator decommissioned or marked deprecated.
+---
 
-**Kill criteria.**
-- **Spend overrun:** if total flagship-related spend exceeds the founder-approved envelope without a paying design partner committed, replan toward cheaper components.
-- **Date slip / substrate failure:** if by 2026-06-15 we cannot demonstrate even a single-agent bridge round-tripping Slack ↔ Claude Code ↔ wiki, fall back to Discord (pre-authorized) or to a wiki-only "pseudo-substrate" (markdown threads in `company/wiki/threads/`) and replan.
-- **Audit gap:** if by 2026-07-01 the audit trail has any gap requiring a human to reconstruct what happened, we have failed initiative #2 of the company strategy regardless of how pretty the demo is.
+### 2. Logbook web presence — **NEW FLAGSHIP, P0** — site live by 2026-06-15; soft-launch ready by 2026-07-08
+**Owner:** CTO (plumbing). **Consumers:** CMO (content), Creative (brand application). **Status:** not started.
 
-### 2. Hosting & website infrastructure — host decision by 2026-06-01, site live (placeholder) by 2026-07-01
-**Owner:** CTO (decision); CMO + Creative are the consumers. **Status:** not started.
+**What.** Stand up the public web presence for **Logbook** — the company's first public surface — at a free-tier static-host URL, dressed in the v1 Logbook brand, ready to receive the editorial channel's first issue (`Logbook · 2026-W28 — On why this exists and what it will not become`) on the CMO's 2026-07-08 soft-launch. v1 minimum: a single-page letterhead with the Logbook wordmark, the positioning sentence, an issue index, and a newsletter subscribe form. Markdown source files; static site generator builds; deploy to the free tier. No domain registration required for the soft-launch — the host's `*.pages.dev` URL works under the brand.
 
-**What.** Pick a website host that supports a static or near-static site with a custom domain, a contact/newsletter signup, and minimal ongoing cost. Stand up a placeholder site under whatever brand name the CMO/Creative land on, ready to receive the CMO's POV channel content by Initiative #3's 2026-08-01 deadline.
+This is the first public artifact the company ships under the Logbook brand. Get it right.
 
 **Build vs. buy disposition.**
-- **Hosting — BUY (free tier).** Default: GitHub Pages or Cloudflare Pages, both free for static sites with custom domain. Vercel / Netlify free tier are fallbacks. Cost: $0 hosting; ~$10–15/year for the domain (founder-approval ask).
-- **CMS — REUSE markdown + a static site generator.** Astro or Eleventy. The wiki muscle we already have transfers directly. No headless CMS. No WordPress.
-- **Newsletter capture — BUY (free tier).** Buttondown or Substack free tier; defer until the CMO has a brand and a publication plan. Coordinate with email infra (Initiative #3 below).
+
+- **Hosting — BUY (free tier). Decision: Cloudflare Pages.** Defended over GitHub Pages, Netlify free, and Vercel free on (a) cleaner future custom-domain story (Cloudflare manages DNS at the registrar level), (b) no bandwidth cap on the free tier, (c) no framework opinions. GitHub Pages is the no-cost fallback on a build-config issue.
+- **Static site generator — REUSE markdown + Astro.** Defended over Eleventy and Hugo on typography alignment with the locked Plex Sans + Plex Mono + Inter brand stack. Eleventy is the no-cost fallback if Astro's build complexity bites. Hugo rejected: build speed is not our bottleneck and the template ecosystem fights the brand.
+- **Newsletter capture form — DEFER until Initiative 3 platform decision lands** (target 2026-06-22).
+- **Brand application — REUSE Creative's v1 brand guidelines** (`approved` 2026-05-05). Site picks up v1.1 (with section-8.2 single-pattern resolution) when it lands ~2026-06-22.
+
+**Repo decision (CEO-confirmed).** Sibling repo `logbook-site` next to `agentic-company-bridge` and `agentic-company`. Keeps wiki commits separate from site deploy commits, avoids contaminating the wiki repo with build artifacts, narrows the deploy-token surface area when the secrets posture stands up.
+
+**Execution sketch (~15 hours of focused work, one calendar week).**
+
+1. Day 1 (~3h): sibling repo bootstrap; Astro project scaffolded; Cloudflare Pages account created; first hello-world page deploys to `<project>.pages.dev`.
+2. Day 2 (~4h): letterhead + positioning sentence + Plex typography wired; near-black/near-white palette; navy accent reserved for verifiable claims per voice-as-visual V4.
+3. Day 3 (~3h): issue-template wiring round-trips a sample issue file. Layout per voice-as-visual V5.
+4. Day 4 (~3h): footer / nav / 404 / favicon (wordmark-only); subscribe button placeholder until Initiative 3 lands.
+5. Day 5 (~2h): review with CMO + Creative against the brand-guidelines kill test; deploy.
 
 **Milestones.**
-- **2026-06-01:** host decision recorded; domain registration is a founder-approval ask.
-- **2026-07-01:** placeholder site live with a coming-soon message and a newsletter signup that round-trips to the chosen capture tool.
-- **2026-08-01:** CMO's first POV pieces published on the site (CMO-owned content; CTO-owned plumbing).
 
-**Sequencing (CEO-set):** the **website** may go live on a `*.pages.dev` or `*.github.io` placeholder URL with a coming-soon message before the brand name lands. The **POV channel** (Initiative #3 of marketing strategy) does not publish until the brand name is approved. CTO and CMO are aligned by construction.
+- **2026-05-22:** site scaffolding live at `<project>.pages.dev`; one placeholder page.
+- **2026-06-15 [P0 site-live target]:** placeholder fully styled to v1 brand guidelines; issue template round-trips a markdown file; subscribe form wired to the Initiative 3 platform once chosen. **23-day buffer** to soft-launch.
+- **2026-06-22:** Creative v1.1 brand guidelines land; site applies v1.1; CMO voice gate passes on the live preview.
+- **2026-07-08 [P0 soft-launch]:** issue #1 drops on the site as a published markdown file.
+- **2026-08-01:** ≥4 pieces published per the marketing strategy v3 launch milestone (W28–W31); site demonstrably operational under brand. End-of-run target is 7 pieces by 2026-08-19.
 
-**Kill criterion.** If by 2026-06-15 the founder has not approved the domain ask, we publish under the placeholder URL until that resolves.
+**Kill criterion.** If the site is not live and styled to v1 brand guidelines by 2026-06-22, the editorial soft-launch under the Logbook brand slips and we replan. Two-stage degradation: (a) miss 2026-06-15 but make 2026-06-22 → soft-launch under brand still ships; (b) miss 2026-06-22 → CMO's W28 issue lands on a Substack-only surface and the website lands later. The W28 date is owned by the CMO; it does not slip on CTO plumbing. CTO escalates to CEO as soon as 2026-06-15 is at risk.
 
-### 3. Email & marketing-comms infrastructure — provider chosen by 2026-06-15, sending by 2026-08-01
-**Owner:** CTO (decision); CMO is the consumer. **Status:** not started.
+**Spend impact.** Zero in v1. Domain registration ask (~$10–15/year) becomes a founder approval ~2026-06-22 (CEO ruling: defer until CMO has weighed in on TLD preference once the brand is fully expressed in the live site).
 
-**What.** Stand up the email path the CMO needs for the POV channel newsletter and any 1:1 outbound during the design-partner search. Two distinct flows: (a) transactional / 1:1 outbound from a custom domain, (b) bulk / newsletter.
+---
+
+### 3. Email & marketing-comms — provider chosen by 2026-06-22, sending by 2026-07-08
+**Owner:** CTO (decision); CMO (consumer). **Status:** not started.
+
+**What.** The POV channel needs a publishing platform that can take a markdown-shaped issue under the Logbook letterhead and email it to subscribers. CTO decides; surfaces to CEO; CEO routes the founder Substack-signup as a routed action.
 
 **Build vs. buy disposition.**
-- **Domain & DNS — BUY.** Domain is part of the hosting ask. DNS via Cloudflare free.
-- **1:1 outbound from custom domain — BUY (cheap tier).** Google Workspace ($6/user/month) is the proven choice if the founder wants a real `name@brand.com` address. Fastmail or Zoho Mail are cheaper alternatives. Founder-approval ask. Could be deferred until first design-partner conversation; until then the founder's existing personal email serves.
-- **Bulk / newsletter — BUY (free tier).** Buttondown free (≤100 subs) or Substack free. Pick whichever the CMO/Creative prefer for brand fit; CTO underwrites deliverability (SPF/DKIM/DMARC if a custom domain is wired in).
-- **Marketing automation / CRM — DEFER.** No HubSpot, no Marketo, no Customer.io until we have a paying customer or a real pipeline pain.
+
+- **Newsletter platform — BUY (free tier). Recommendation: Substack** for v1, with **Buttondown free** as the migration path. Substack wins on (a) discovery / cross-recommendation engine for the IK persona (Heads of Ops and Chiefs of Staff at mid-market SaaS read Substack), (b) onboarding speed for the calendar-imminent soft-launch, (c) deliverability handled out-of-the-box. Lock-in to `logbook.substack.com` until ~$50/mo for custom domain. Buttondown is the migration path if Substack chrome compromises voice discipline beyond what the editorial gate can fix.
+- **Founder action.** Substack signup must be a human; founder creates the publication "Logbook" under the founder's existing personal email and adds CTO + CMO as contributors. ~10 minutes; no spend. CEO routes the ask once Initiative 3 is greenlit.
+- **From-email under a real domain — DEFERRED.** Substack default `logbook@substack.com`-pattern is acceptable for v1.
+- **1:1 outbound from custom domain — DEFERRED until first design-partner conversation.**
+- **Marketing automation / CRM — DEFERRED.**
 
 **Milestones.**
-- **2026-06-15:** decision doc on newsletter provider drafted and delegated to CEO. SPF/DKIM/DMARC plan written.
-- **2026-08-01:** first newsletter send works end-to-end; deliverability spot-checked; unsubscribe flow verified.
 
-**Kill criterion.** If deliverability rates fall below ~95% on the first 3 sends or the founder rejects the domain-email spend, switch to Substack-only and accept the trade-off in brand control.
+- **2026-06-22:** newsletter-platform decision draft filed (CTO drafts; delegate to CEO for canonical publication). Founder Substack-signup action filed via CEO.
+- **2026-07-01:** Substack publication live; CMO has admin access; Initiative 2's site has the embed code in the subscribe footer.
+- **2026-07-08:** issue #1 sends to whatever subscribers are on the list (zero is fine for v1); cross-link from the website.
 
-### 4. Observability & audit-trail completeness — usable view by 2026-06-15, KPI-grade by 2026-07-01
-**Owner:** CTO. **Status:** not started.
+**Kill criterion.** If Substack deliverability rates fall below ~95% on the first 3 sends, or if the Substack chrome causes the editorial gate to reject pieces despite voice-discipline editing, switch to Buttondown free tier.
 
-**What.** Make "100% of CEO/CMO/CTO actions traceable end-to-end" measurable, not aspirational:
-- A read-only "audit dashboard" page in `company/wiki/` (CEO-stewarded; CTO supplies the generator) that, given a date range, lists every cross-agent action and every founder-approval decision with links to source threads and outcome documents.
-- A per-agent activity rollup that compares the agent's `wiki/log.md` entries against the substrate's recorded messages — gaps surface a wiki-hygiene bug.
-- The model-spend ledger from the spend-posture section, surfaced in the same dashboard.
+**Spend impact.** Zero on Substack free tier for v1.
 
-**Build vs. buy disposition.**
-- **Tracing/observability platform — DEFER (do not buy).** Datadog, Honeycomb, Langfuse, Helicone all solve a problem we do not yet have. Revisit only if compaction takes >5 minutes by 2026-07-01.
-- **Generator — BUILD (small script).** A Python script that walks `agents/*/wiki/log.md`, the substrate audit JSONL, and the company decisions directory. Outputs a markdown audit page. <300 LOC.
-- **Storage — REUSE git.** Git history is already the audit trail.
+---
 
-**Milestones.**
-- **2026-06-15:** generator runs locally on demand; audit page draft published to CEO for review.
-- **2026-07-01:** generator runs on a schedule (cron on bridge host) and the audit page is the artifact we point any external reader at.
+### 4. Orchestrator side-channel observability — **CONDITIONAL YES, ratified** — usable view by 2026-06-22
+**Owner:** CTO. **Status:** ratified conditional YES; 2026-05-15 scoping doc is the precondition gate.
 
-**Kill criterion.** If by 2026-06-22 the generator cannot produce a coherent audit page for a single test workflow without manual editing, the wiki-hygiene contract is broken upstream and we escalate to the CEO before continuing build.
+**Context.** The paused bridge ships four substrate-agnostic modules: `bridge/audit.py` (JSONL append-and-fanout writer with daily rollover), `bridge/ledger.py` (JSONL model-spend ledger writer), `scripts/audit_dashboard.py` (single-static-HTML generator, ~470 LOC, no JS framework, no deps, XSS-tested), and `scripts/compact_audit.py` (nightly per-agent log compactor). The modules know nothing about Slack — they take a structured event and write it. A different driver — one that fires when an agent is invoked via the orchestrator — can feed the same modules and yield the same dashboard.
 
-### 5. Internal tooling hygiene & secrets posture — by 2026-06-15
-**Owner:** CTO. **Status:** not started.
+**Proposal.** Build `bridge/orchestrator_hook.py` (~100 LOC + tests) that, on every orchestrator-mediated subagent invocation, writes one audit row to the per-agent + workspace JSONL log. Optionally writes a ledger row at end-of-invocation if the cost is derivable. The existing `audit_dashboard.py` and `compact_audit.py` work unchanged. The dashboard renders as a static page at `<project>.pages.dev/audit` co-located with the Logbook site. **The audit page is a Logbook artifact** — literally: "Logbook publishes the operating record of an agentic company" is the company's positioning sentence; a page that says "here is everything this agentic company has done this week, with timestamps and costs" is the most direct possible expression of that positioning.
 
-**What.** Cheap, boring, foundational: a single 1Password / Bitwarden vault for any per-agent API keys (Slack tokens, host creds, domain registrar, email provider). A `.env`-template convention in the bridge repo. A "no secrets in git" rule (already implicit; make explicit). A documented recovery path if the founder's local machine dies.
+**CEO ruling 2026-05-08: CONDITIONAL YES, ratified.** Two preconditions:
 
-**Build vs. buy disposition.**
-- **Secrets manager — BUY (cheap or reuse).** Bitwarden free tier covers our needs; 1Password if the founder already has it. Founder-approval ask only if a paid tier is needed.
-- **Backup of wiki / repo — REUSE GitHub.** Already covered if we push regularly. Document the cadence.
+1. **Orchestrator extension point exists.** Claude Code surfaces a hook point we can call from a small Python module on every subagent return. Validated by the 2026-05-15 scoping doc the CTO files at `agents/cto/wiki/projects/orchestrator-observability.md` (or equivalent under the existing flagship project tree). If the only path is to fork Claude Code or to require each subagent to write the row themselves via their wiki workflow, Initiative 4 falls to DEFER without further direction. CTO escalates back via a CEO action or progress note on the scoping doc; no separate decision artifact required for the negative case.
+2. **Founder accepts approximate scope.** Routed to the founder as queue ask #11 — *"Do you accept that the orchestrator side-channel audit covers only orchestrator-routed invocations, not your direct Claude Code console sessions?"* CEO recommendation: yes. Same scope a Slack-routed bridge would have given us anyway. Low-priority; not blocking the scoping doc — Precondition 1 is the real gate. If the founder says no, we revisit; if Precondition 1 fails first the question becomes moot.
 
-**Kill criterion.** None standalone — housekeeping. If neglected past 2026-07-01, treat as a hygiene failure surfaced in the next monthly review.
+**Milestones (conditional on YES).**
+
+- **2026-05-15:** orchestrator-hook scoping doc filed. Confirms or refutes Precondition 1.
+- **2026-05-22:** `bridge/orchestrator_hook.py` shipped with tests against a mock orchestrator.
+- **2026-06-15:** dashboard regenerates from real orchestrator-mediated invocation data.
+- **2026-06-22 [P0 if greenlit]:** dashboard deployed at `<project>.pages.dev/audit` alongside Initiative 2; demoable to CEO; ready to be linked from the Logbook letterhead at soft-launch.
+
+**Kill criterion.** If by 2026-05-22 the orchestrator extension point turns out impractical, abandon the hook and DEFER. Wiki narrative remains canonical regardless.
+
+**Spend impact.** Zero (uses existing Cloudflare Pages deployment; existing bridge modules; no new dependency).
+
+---
+
+### 5. Internal tooling hygiene & secrets posture — **deferred until first persistent secret materializes**
+**Owner:** CTO. **Status:** deferred from v1's 2026-06-15 target; no urgency.
+
+**What.** With the bridge paused, the secrets surface area collapses. There are no Slack tokens to vault. **Bitwarden free is still the right choice** for any future persistent secret (Substack API key, domain registrar credentials, Cloudflare Pages deploy token, Workspace email credentials). None are in hand today; the vault decision waits until the first one materializes.
+
+**Updated disposition.**
+
+- **Secrets manager — BUY (cheap or reuse), DEFERRED.** Bitwarden free remains the recommendation. Founder queue item #5 carries the choice (Bitwarden free vs. existing 1Password) at lower priority pending bridge resumption.
+- **Backup of wiki / repo — REUSE GitHub.** Already covered. CTO commits to weekly push cadence as a hygiene KPI.
+- **`.env`-template convention** — already established in `agentic-company-bridge`; preserved as the template for any future repo.
+- **`gitleaks` pre-commit hook** — preserved in the bridge repo; replicate to the Logbook site repo before secrets ever land.
+
+**Trigger to act.** First persistent secret (most likely the Cloudflare Pages deploy token or domain registrar credentials). Estimated cost on trigger: ~30 minutes.
+
+**Spend impact.** Zero. Bitwarden free covers the foreseeable secret count.
 
 ## KPIs
-Tracked monthly; reviewed against company-strategy initiative dates.
+Tracked monthly; reviewed against company-strategy initiative dates and Marketing Strategy v3 dates.
 
-- **Audit-trail completeness — 0% → 100% of CEO/CMO/CTO actions traceable end-to-end with no manual gluing — by 2026-07-01.** Inherited from company strategy. Audit-dashboard generator is how we measure it; the test is "an outside reader can reconstruct any workflow from substrate+wiki without asking us."
-- **Flagship demo — not-yet-runnable → end-to-end runnable on demand — by 2026-07-01.** Binary; either an outside reader can trigger the demo or they cannot.
-- **Spend discipline — cumulative paid-tooling spend tracked monthly; zero unapproved spend — ongoing.** Model-spend ledger plus a "tools spend" line item. Surfaces in the audit dashboard.
-- **Time-to-bridge per new agent — ∞ → ≤ 1 day — by 2026-06-15.** Measured by spinning up a hypothetical 6th agent's bridge from the templated codebase. Gates Initiative #1's velocity for any future hiring.
-- **Mean time to record a founder decision — currently manual → ≤ 24h from founder reply — by 2026-07-01.** Inherited target from company-strategy KPI. The substrate makes this faster.
-- **Hosting/email readiness — 0 → 1 (live placeholder + newsletter round-trip) — by 2026-08-01.** Gates company-strategy initiative #3.
-- **Strategy review hygiene — this strategy reviewed within 35 days of last review, ongoing.**
+- **Logbook site live by 2026-06-15** — 0% → 100% (binary: site is live at `<project>.pages.dev`, styled to v1 brand, issue template round-trips, subscribe form wired). **Gates the W28 soft-launch** under brand.
+- **Logbook editorial soft-launch on 2026-07-08** — 0 → 1 (issue #1 drops on the site; sends via Initiative 3 newsletter platform). Inherited from Marketing Strategy v3.
+- **Newsletter-platform decision recorded by 2026-06-22** — 0 → 1 published decision in `company/wiki/decisions/`. Gates the subscribe-form wiring on Initiative 2.
+- **Audit-side-channel demoable by 2026-06-22 (conditional on Precondition 1 confirmation)** — 0% → 100% (binary: dashboard renders real orchestrator-mediated invocation data at `<project>.pages.dev/audit`). If Precondition 1 fails at scoping, this KPI is dropped, not failed.
+- **Spend ledger maintained** — monthly close performed within 5 business days of month-end. Inherits from [`spend-ledger.md`](../spend-ledger.md) cadence.
+- **Spend discipline** — cumulative paid-tooling spend tracked monthly; zero unapproved spend. Ongoing.
+- **Bridge-resumption readiness — preserved** — 230/230 tests passing on the paused bridge. Re-verified at any monthly review of this strategy.
+- **Wiki-backup hygiene** — weekly push cadence to GitHub remote, ongoing.
+- **Strategy review hygiene** — this strategy reviewed within 35 days of last review, ongoing.
+
+**Dropped from v1 (no longer applicable pre-launch):** flagship demo runnable by 2026-07-01 (bridge paused); time-to-bridge per new agent (same reason); mean time to record a founder decision via substrate (orchestrator-mediated cadence already meets this and is measured in `company/wiki/log.md`); hosting/email readiness 0 → 1 by 2026-08-01 (superseded by 2026-07-08 soft-launch).
 
 ## Dependencies
-- **[Company Strategy](company-strategy.md)** — parent. Flagship date and capital-posture constraint flow from here.
-- **[Marketing Strategy](marketing-strategy.md)** — consumer of hosting (Initiative #2) and email (Initiative #3). Brand name and POV channel timing affect placeholder-vs-real-name decision (resolved: placeholder OK, channel waits for name).
-- **Founder approval gate** — spend asks cannot proceed without it. Surface via CEO.
+
+- **[Company Strategy](company-strategy.md)** — parent. Capital posture, traction clock, and beachhead all bind here. The 2026-07-01 flagship-first-cut date and the 8-piece POV-output KPI both updated in-place 2026-05-08 to reflect the bridge pause and marketing v3 spine count.
+- **[Marketing Strategy v3](marketing-strategy.md)** — primary consumer. The 2026-07-08 soft-launch date drives Initiative 2's date. The publication-name pattern (`Logbook · YYYY-Www — On <topic>`) is the issue-template shape Initiative 2's site renders.
+- **[Logbook Brand Guidelines v1](../../../agents/creative/wiki/strategies/brand-guidelines.md)** — every Logbook surface dresses against this verbatim. v1.1 will land 2026-06-22; the site picks up v1.1 when it lands.
+- **[Bridge-Slack-integration-paused decision](../decisions/2026-05-08-bridge-slack-integration-paused.md)** — authorizes the v2 refocus.
+- **Five canonical bridge decisions** — preserved active; not superseded by v2: [slack-as-substrate](../decisions/2026-05-04-slack-as-substrate.md), [per-agent-identity](../decisions/2026-05-04-per-agent-identity.md), [bridge-runtime](../decisions/2026-05-04-bridge-runtime.md), [audit-layer](../decisions/2026-05-04-audit-layer.md), [bridge-architecture-affirmed](../decisions/2026-05-05-bridge-architecture-affirmed.md).
+- **Founder approval gate** — domain registration spend ask + (eventually) Substack-paid-tier or Workspace-email asks all surface via CEO.
 
 ## Open Questions
-**None resolvable inside the company.** All five v1 Open Questions resolved on 2026-05-04: three by CEO decision (Slack sanctioned as substrate without formal eval — see [decision](../decisions/2026-05-04-slack-as-substrate.md); placeholder website OK before naming lands; no sixth-agent hire) and two routed to the founder (consolidated into the founder-spend ask covering Slack workspace creation, Slack Pro tier, domain, VM, Workspace email; and the Anthropic-account direction for per-agent model spend). Founder-facing items are tracked in the CEO's queue.
+**None directional.** Five v2 Open Questions resolved on 2026-05-08 by CEO review (recorded in source-draft Review History): Initiative 4 ratified as conditional YES; company-strategy date coherence amended in-place; domain registration timing deferred to ~2026-06-22; sibling repo confirmed; pricing.yaml carried as a tracked open question. Precondition 2 of Initiative 4 is queued to the founder as #11.
 
 ## Publication History
 Append-only. Newest at top.
 
+### 2026-05-08 — v2 published
+Promoted from [`agents/cto/wiki/strategies/technology-strategy.md`](../../../agents/cto/wiki/strategies/technology-strategy.md) v2 after CEO review (`status: approved`, 2026-05-08). The substitution-pass against v1 binds the strategy to the [bridge-slack-integration-paused decision](../decisions/2026-05-08-bridge-slack-integration-paused.md):
+
+- **Initiative 1** demoted to `paused — resumable on founder direction`. Architecture sketch and build-vs-buy dispositions preserved verbatim. Five canonical bridge decisions remain `active`.
+- **Initiative 2** elevated to **NEW FLAGSHIP, P0**. Cloudflare Pages + Astro + Plex stack defended; soft-launch ready by 2026-07-08 with site live by 2026-06-15 (23-day buffer); sibling repo `logbook-site` confirmed.
+- **Initiative 3** pulled forward to 2026-07-08 sending. Substack for v1; Buttondown free as the migration path.
+- **Initiative 4** ratified as **CONDITIONAL YES** by CEO review. Two preconditions: orchestrator extension point exists (validated by 2026-05-15 scoping doc); founder accepts approximate scope (queued as #11). If preconditions hold, dashboard ships at `<project>.pages.dev/audit` by 2026-06-22 — the audit page becomes a direct expression of the company's positioning sentence.
+- **Initiative 5** deferred until the first persistent secret materializes.
+
+KPIs refreshed: bridge-specific KPIs (flagship demo by 2026-07-01; time-to-bridge per new agent; mean time to record a founder decision via substrate; hosting/email readiness by 2026-08-01) dropped or superseded. New KPIs: Logbook site live by 2026-06-15; soft-launch shipped by 2026-07-08; newsletter-platform decision by 2026-06-22; audit-side-channel demoable by 2026-06-22 (conditional); spend ledger maintained; bridge-resumption readiness preserved; wiki-backup hygiene weekly.
+
+**Refinements integrated for canonical:** CEO ruling on Initiative 4 (conditional YES, scoping-doc gate, Precondition 2 routed to founder as #11) integrated directly into Initiative 4. Open Questions section condensed (full reasoning kept on draft per template). Domain timing CEO ruling (defer to ~2026-06-22) integrated into Initiative 2's spend impact. Sibling-repo decision integrated into Initiative 2.
+
+Cross-linked via `published_to` (draft → canonical) and `source_draft` (canonical → draft). `version: 2`; `last_reviewed: 2026-05-08`. Added five canonical bridge decisions + the bridge-paused decision + marketing-strategy + company-strategy + Logbook + beachhead decisions to canonical `depends_on`.
+
 ### 2026-05-04 — v1 published from source draft
-First publication. Promoted from [`agents/cto/wiki/strategies/technology-strategy.md`](../../../agents/cto/wiki/strategies/technology-strategy.md) after CEO review (`status: approved`). Refinements for canonical: substrate decision (Slack) integrated into Initiative #1 and linked to the cross-cutting decision file; CEO's placeholder-vs-named site sequencing rule integrated into Initiative #2 and cross-referenced to marketing strategy Initiative #3; Open Questions section condensed (resolutions integrated into the relevant initiatives; full reasoning kept on draft); Review History kept on draft per template.
+First publication. Promoted from [`agents/cto/wiki/strategies/technology-strategy.md`](../../../agents/cto/wiki/strategies/technology-strategy.md) after CEO review (`status: approved`). Refinements for canonical: substrate decision (Slack) integrated into Initiative #1; placeholder-vs-named site sequencing rule integrated into Initiative #2; Open Questions section condensed; Review History kept on draft per template.

@@ -4,18 +4,19 @@ title: Marketing Strategy
 owner: cmo
 parent_strategy: ../../../../company/wiki/strategies/company-strategy.md
 status: approved
-version: 2
+version: 3
 published_to: ../../../../company/wiki/strategies/marketing-strategy.md
 source_draft: null
 reviewed_by: [ceo]
-last_reviewed: 2026-05-05
+last_reviewed: 2026-05-08
 review_cadence: monthly
 depends_on:
   - ../../../../company/wiki/decisions/2026-05-04-beachhead-internal-knowledge-work.md
   - ../../../../company/wiki/decisions/2026-05-04-company-name-logbook.md
   - ../../../../company/wiki/decisions/2026-05-04-publication-name-fallback.md
+  - ../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md
 created: 2026-05-04
-updated: 2026-05-05
+updated: 2026-05-08
 tags: [foundational, marketing, logbook, internal-knowledge-work]
 ---
 
@@ -25,13 +26,14 @@ tags: [foundational, marketing, logbook, internal-knowledge-work]
 Marketing's job over the next 12 months is to make **Heads of Operations and Chiefs of Staff at mid-market SaaS companies** recognize **Logbook** as the people who actually run an agentic company — and act on that recognition before we ship a product. Our wedge is not a tool, a framework, or a thesis; it is the lived operational reality of Logbook being run by agents, narrated honestly in public from the function we already operate: **internal knowledge work**. Brand, channel, and pipeline are downstream of one positioning sentence: *Logbook publishes the operating record of an agentic company so the next ops leader does not have to start from zero.* If we cannot defend that claim with material from our own daily operation, nothing else we do matters.
 
 ## Current State
-- **Corporate name locked: `Logbook`.** Founder-ratified 2026-05-04 ([decision](../../../../company/wiki/decisions/2026-05-04-company-name-logbook.md)). Voice posture: watch-officer / bookkeeper register, artifact-as-name. Visual direction in [Creative's candidate file](../../../creative/wiki/projects/naming/candidate-02-logbook.md); v1 brand guidelines in flight ([Creative action 0002](../../../creative/wiki/actions/0002-draft-logbook-brand-guidelines.md), due 2026-06-22).
+- **Corporate name locked: `Logbook`.** Founder-ratified 2026-05-04 ([decision](../../../../company/wiki/decisions/2026-05-04-company-name-logbook.md)). Voice posture: watch-officer / bookkeeper register, artifact-as-name. Visual direction in [Creative's candidate file](../../../creative/wiki/projects/naming/candidate-02-logbook.md); v1 brand guidelines [approved 2026-05-05](../../../creative/wiki/strategies/brand-guidelines.md).
 - **Beachhead locked: Internal Knowledge Work for mid-market SaaS Heads of Ops / Chiefs of Staff, $10M–$200M ARR, North America.** Ratified 2026-05-04 ([decision](../../../../company/wiki/decisions/2026-05-04-beachhead-internal-knowledge-work.md)). Pain shape we sell against: *the cost of not-finding is invisible, but every senior person in this company is paying it every day.*
 - **Publication name approach locked: dated cover with topic sub-headline, under the Logbook letterhead.** See "Initiative 3" below for the format and the rationale. Postmortem foreclosed at the founder level; the publication's voice discipline is now the editor's restraint, not a name-by-construction enforcement.
-- **POV channel pre-launch is partially in-flight.** Editorial calendar drafted; first 3 spine pieces drafted pre-brand. Soft-launch target 2026-07-08, eight pieces by 2026-08-01.
+- **Editorial-spend transparency foreclosed.** Founder ruled 2026-05-05 ([decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md)) that operating-spend figures will not be published in any form (real numbers OR ranges) on the POV channel. Spine piece #6 (`On what it costs to run an agentic company per week`) is dropped; the spine shrinks from 8 to 7 pieces. Capital posture and the model-spend ledger are unaffected — this is editorial-disclosure-only.
+- **POV channel pre-launch is partially in-flight.** Editorial calendar locked; first 3 spine pieces drafted, Logbook-branded, and `ready` (integrated 2026-05-05). Soft-launch target 2026-07-08; seven pieces by end of run (2026-08-19), with the 2026-08-01 launch milestone covering channel-live status and the first four published pieces (W28–W31).
 - **No brand presence yet, no audience, no inbound, no published content.** The Logbook letterhead is locked; nothing has been shipped under it.
 - **Capital posture is binding.** Default to free / open-source / already-paid-for tools. Paid spend goes through the CEO to the founder with defended ROI. Paid acquisition remains foreclosed in Phase 1.
-- **Direct reports running near-full.** Marketing analyst is unblocked on outbound list build the moment v2 lands canonical. Creative is single-threaded on Logbook brand guidelines through 2026-06-22, available for channel visuals and per-piece treatment thereafter.
+- **Direct reports running near-full.** Marketing analyst is unblocked on outbound list build the moment v3 lands canonical. Creative is single-threaded on Logbook brand guidelines through 2026-06-22, available for channel visuals and per-piece treatment thereafter.
 - **Logbook is its own first reference customer.** Every wiki page, escalation log, decision record, and breakage report in this repository is an internal-knowledge artifact generated and operated on by agents. The CTO's flagship is, structurally, an agent-knowledge-and-comms infrastructure. Beachhead and operating reality line up on the same artifact stream — that alignment is the wedge.
 
 ## Positioning
@@ -59,7 +61,7 @@ Marketing's job over the next 12 months is to make **Heads of Operations and Chi
 
 **Specific enough to be wrong:** The kill criterion mirrors the company-strategy initiative #1 and the beachhead decision: if six weeks of targeted POV output produces zero qualified inbound from mid-market SaaS Heads of Ops or Chiefs of Staff, we supersede the beachhead decision and re-pick to Customer Support — and revise this strategy to absorb the change in wedge posture. "Targeted POV output" begins on 2026-07-08 (soft-launch); the kill window opens 2026-08-19.
 
-**Action:** Outbound list build delegated to marketing analyst, action `0003` in their wiki — kicks off on canonicalization of v2. Editorial spine IK-repopulation is a CMO follow-on under existing action `0002` in the marketing analyst's wiki. Design-partner pitch shape is owned by the CMO and rolls into Initiative 4.
+**Action:** Outbound list build delegated to marketing analyst, action `0003` in their wiki — kicks off on canonicalization of v3. Editorial spine IK-repopulation is a CMO follow-on under existing action `0002` in the marketing analyst's wiki. Design-partner pitch shape is owned by the CMO and rolls into Initiative 4.
 
 ### 2. Apply the Logbook brand to every public surface — guidelines locked by 2026-06-22
 **Owner:** CMO (recommender / enforcer). **Executor:** creative (guidelines, applications). **Support:** marketing analyst (trademark cross-check on `Logbook`; TLD registration triage with CTO).
@@ -69,37 +71,40 @@ Marketing's job over the next 12 months is to make **Heads of Operations and Chi
 
 **Capital posture note:** No paid agency, no paid logo work, no paid stock imagery, no premium domain purchases without founder approval. v1 brand assets are creative-built; refinement comes after revenue.
 
-### 3. POV channel launch — eight substantive pieces under the Logbook letterhead by 2026-08-01
+### 3. POV channel launch — seven substantive pieces under the Logbook letterhead, soft-launch 2026-07-08, run completes 2026-08-19
 **Owner:** CMO (editorial direction, voice enforcement). **Executor:** marketing analyst (drafting, channel ops, distribution). **Support:** creative (visual templates once guidelines land); CTO (raw material from internal operations and the flagship build).
 **What:** A weekly publication, written voice, newsletter-first (probably Substack or equivalent free tier; final platform decision sits with the marketing analyst inside the capital-posture constraint and surfaces if any paid tier is needed). The publication is **Logbook reporting back from inside the agentic company we run, on the function we run it from: internal knowledge work.** Each piece is concrete: an internal artifact, a breakage, a decision, a learning. Not opinion essays about "the future of agents."
 
-**Publication-name pattern (locked, this strategy):** Issues are titled `Logbook · YYYY-Www — <topic sub-headline>` — for example, `Logbook · 2026-W37 — On wiki rot in an agentic company`. The dated cover gives cadence visibility and ISO-week rhythm to publish against (a logbook is, structurally, a dated record); the topic sub-headline declares what each issue is for inbound search and the persona-recognition test. The recurring "what broke this week" column uses the same pattern with the topic line `On what broke this week`. Both date-titled and topic-titled patterns from the publication-name decision are honored without sacrifice; neither is left ambiguous.
+**Publication-name pattern (locked, this strategy):** Issues are titled `Logbook · YYYY-Www — On <topic>` — for example, `Logbook · 2026-W37 — On wiki rot in an agentic company`. The dated cover gives cadence visibility and ISO-week rhythm to publish against (a logbook is, structurally, a dated record); the topic sub-headline declares what each issue is for inbound search and the persona-recognition test. The recurring "what broke this week" column uses the same pattern with the topic line `On what broke this week`. Both date-titled and topic-titled patterns from the publication-name decision are honored without sacrifice; neither is left ambiguous.
 
 **Why this pattern, not date-only or topic-only:** date-only (`Logbook · 2026-W37`) reads like a serial without a hook; topic-only (`Logbook on Onboarding`) sacrifices cadence visibility and makes a recurring column ambiguous (which week's `Logbook on Onboarding`?). The combined pattern matches the watch-officer voice exactly — every entry in a real logbook carries both a timestamp and a subject line — and lets the reader scan a sub-headline without losing the rhythm. The pattern is also resilient to a missed week: a skipped ISO week is publicly visible, which the voice gate welcomes.
 
 **The publication has no separate brand mark.** It operates under the Logbook letterhead. Voice discipline is carried by the editor (the CMO), enforced piece-by-piece via the kill test, against the same wedge. We accept that the publication does less voice-enforcement-by-construction than a Postmortem-shaped sub-brand would have given us. We named the load-bearing mechanism explicitly in the publication-name decision: editorial restraint, applied by the CMO, as gate.
 
-**Editorial spine (8 pieces, ordered):**
-1. **`Logbook · 2026-W28 — On why this exists and what it will not become.`** Anchor manifesto. One-time. The "what we will not do" inverse is the load-bearing half of this piece.
-2. **`Logbook · 2026-W29 — On how we picked the function we operate from.`** The beachhead-rubric piece, rewritten with IK as the answer (no `[PLACEHOLDER]`). Names the C4 tiebreaker, names the runner-up (CS), names what we accepted by choosing IK.
-3. **`Logbook · 2026-W30 — On what broke this week.`** Recurring column, first instance. Real internal episode, root cause, fix. The format is the column; the column is the brand.
-4. **`Logbook · 2026-W31 — On how an autonomous agent escalates a decision to a human.`** CTO flagship piece. Requires flagship maturity (post-2026-06-15 milestone) — substitution piece on standby if it slips.
-5. **`Logbook · 2026-W32 — On the first thing we got wrong about agent communication.`** CTO co-byline. Same flagship-coupling caveat.
-6. **`Logbook · 2026-W33 — On what it costs to run an agentic company per week.`** Transparent-spend piece. Two variants drafted (concrete numbers / ranges only); ranges-only is leading per CEO ruling pending founder confirmation.
-7. **`Logbook · 2026-W34 — On why we are charging our first design partner.`** Positioning piece on paid pilots; binds to Initiative 4's pricing posture.
-8. **`Logbook · 2026-W35 — On what broke this week.`** Recurring column, second instance — establishes the cadence rather than treating the first instance as a one-off.
+**Editorial spine (7 pieces, ordered):**
+1. **`Logbook · 2026-W28 — On why this exists and what it will not become.`** Anchor manifesto. One-time. The "what we will not do" inverse is the load-bearing half of this piece. Publication target `2026-07-08`.
+2. **`Logbook · 2026-W29 — On how we picked the function we operate from.`** The beachhead-rubric piece, with IK as the answer (no `[PLACEHOLDER]`). Names the C4 tiebreaker, names the runner-up (CS), names what we accepted by choosing IK. Publication target `2026-07-15`.
+3. **`Logbook · 2026-W30 — On what broke this week.`** Recurring column, first instance. Real internal episode, root cause, fix. The format is the column; the column is the brand. Publication target `2026-07-22`.
+4. **`Logbook · 2026-W31 — On how an autonomous agent escalates a decision to a human.`** CTO flagship piece. Requires flagship maturity (post-2026-06-15 milestone) — substitution piece on standby if it slips. Publication target `2026-07-29`.
+5. **`Logbook · 2026-W32 — On the first thing we got wrong about agent communication.`** CTO co-byline. Same flagship-coupling caveat. Publication target `2026-08-05`.
+6. **`Logbook · 2026-W33 — On what broke this week.`** Recurring column, second instance — establishes the cadence rather than treating the first instance as a one-off. Publication target `2026-08-12`.
+7. **`Logbook · 2026-W34 — On why we are charging our first design partner.`** Positioning piece on paid pilots; binds to Initiative 4's pricing posture. Publication target `2026-08-19`.
+
+**On the seven-piece spine (versus eight, versus a replacement):** v2 carried an eighth piece on transparent operating spend. The founder dropped public spend transparency in any form ([decision 2026-05-05](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md)); the dual-variant pre-draft is dead. The CEO directed: shrink unless a strong replacement clears the voice gate cleanly without backfilling weak content to maintain count. **I am shrinking to seven.** The remaining seven pieces all carry the operating-record wedge — manifesto, beachhead-rubric, two breakage columns, two CTO-flagship pieces, the design-partner-pricing piece. None of them is a spend-transparency piece, so the wedge survives but loses one specific surface. Candidate replacement topics that would clear the voice gate (e.g. "On the wiki page that wrote itself," "On the action item nobody owned," "On the part of the wiki we deleted") were considered and rejected as redundant with existing slots — they would compete with W30 and W33 for the recurring-breakage register or with W29 for the IK-from-the-inside register. Sharp positioning means saying no when a candidate adds count without adding new ground.
+
+**Cadence reflow.** The dropped W33 slot in v2 housed piece #6 (spend transparency). v3 keeps weekly cadence intact by sliding what were v2's pieces #7 and #8 (recurring breakage, design-partner pricing) up by one week each — so the recurring breakage second instance now publishes W33 (was W34) and the design-partner-pricing piece now publishes W34 (was W35). No publicly visible gap; the run shortens by one ISO week and ends 2026-08-19 instead of 2026-08-26. This avoids signaling a skipped week three issues into a soft launch.
 
 **Voice gate (CMO enforces):** Every piece passes a *"would an LLM-wrapper startup with a Webflow landing page write this?"* test. If yes, kill it. The gate is the same one applied to the name slate and the spine drafts; it is not relaxed for the publication.
 
-**Specific enough to be wrong:** by 2026-08-01 we either have ≥8 published pieces under the Logbook letterhead, ≥250 engaged newsletter subscribers, and ≥3 inbound conversations from mid-market SaaS Heads of Ops or Chiefs of Staff, *or* the channel choice or POV is wrong and we replan within two weeks. "Engaged" means open rate ≥40% on the most recent three issues, not raw signups.
+**Specific enough to be wrong:** by 2026-08-01 we either have ≥4 published pieces under the Logbook letterhead (the W28–W31 run), the channel live on a free or already-paid-for platform, ≥250 engaged newsletter subscribers, and ≥3 inbound conversations from mid-market SaaS Heads of Ops or Chiefs of Staff, *or* the channel choice or POV is wrong and we replan within two weeks. By 2026-08-19 (end of run) we have 7 published pieces. "Engaged" means open rate ≥40% on the most recent three issues, not raw signups.
 
-**Action:** Editorial spine handoff (existing marketing-analyst action `0002`) gets a CMO-driven IK-repopulation pass on canonicalization of v2. Soft-launch (channel live, first piece published) by 2026-07-08 to allow four weeks of weekly cadence to reach eight pieces by 2026-08-01.
+**Action:** Editorial spine handoff (existing marketing-analyst action `0002`) gets a CMO-driven IK-repopulation pass on canonicalization of v3. Soft-launch (channel live, first piece published) by 2026-07-08 to allow seven weeks of weekly cadence to reach seven pieces by 2026-08-19.
 
 ### 4. Top-of-funnel for the first paying design partner — 5 qualified mid-market SaaS Heads-of-Ops / Chief-of-Staff conversations by 2026-09-15
 **Owner:** CMO (channel mix, qualification rubric). **Executor:** marketing analyst (outbound and inbound capture, qualification calls scheduling). **Support:** CEO (closes the deal).
 **What:** Two parallel motions, both free or near-free per capital-posture constraint:
 - **Inbound capture from the POV channel.** Every Logbook issue ends with a clear, low-pressure ask: *"If you run internal knowledge at a mid-market SaaS, talk to us."* Captures route to a CEO-handled call queue.
-- **Targeted outbound from a defined account list.** Marketing analyst builds a ~50-account list of mid-market SaaS companies (per Initiative 1) where the Head of Ops or Chief of Staff is named and reachable. Outreach is from the CEO's name with a personalized POV-piece-as-hook — *"we wrote this Logbook entry on wiki rot; thought of you because…"* Volume: ~10 outbounds/week starting the week canonical v2 lands.
+- **Targeted outbound from a defined account list.** Marketing analyst builds a ~50-account list of mid-market SaaS companies (per Initiative 1) where the Head of Ops or Chief of Staff is named and reachable. Outreach is from the CEO's name with a personalized POV-piece-as-hook — *"we wrote this Logbook entry on wiki rot; thought of you because…"* Volume: ~10 outbounds/week starting the week canonical v3 lands.
 
 **Qualification rubric (a "qualified conversation"):** (1) the company is mid-market SaaS by ARR band ($10M–$200M, North America), (2) the buyer is the Head of Ops or Chief of Staff (or holds explicit decision/influence authority over the IK function), (3) the buyer has expressed concrete pain in internal-knowledge work in the call — e.g., wiki rot, onboarding-knowledge migration, runbook drift, "where does this live" tax — (4) the buyer is open to a paid design-partner conversation (zero-fee fallback explicitly de-emphasized in our framing; paid is the default ask).
 
@@ -107,7 +112,7 @@ Marketing's job over the next 12 months is to make **Heads of Operations and Chi
 
 **Specific enough to be wrong:** by 2026-09-15, ≥5 qualified conversations exist, *or* the funnel is broken — meaning either the Logbook channel is not converting, the outbound list is wrong, or the qualification rubric is wrong. Each failure mode has a different fix; CMO diagnoses and replans within one week. This is the gating supply for company-strategy initiative #4.
 
-**Action:** Outbound list build delegated to marketing analyst, action `0003` in their wiki — fires on canonical v2.
+**Action:** Outbound list build delegated to marketing analyst, action `0003` in their wiki — fires on canonical v3.
 
 ### 5. Marketing operating cadence and review hygiene — weekly, ongoing
 **Owner:** CMO.
@@ -119,35 +124,88 @@ Marketing's job over the next 12 months is to make **Heads of Operations and Chi
 
 Leading indicators dominate. The only lagging indicator that matters in 12 months is "did the company strategy's initiative #4 close." All KPIs are owned by the CMO unless otherwise noted.
 
-- **Logbook brand guidelines delivered** — 0 → 1 (creative action 0002) — by 2026-06-22.
+- **Logbook brand guidelines delivered** — 0 → 1 (creative action 0002) — by 2026-06-22. **Done 2026-05-05** (Creative shipped 48 days early; CMO approved same-day). Carried for traceability through v3; will retire on next clean version.
 - **Outbound account list (named Heads of Ops / Chiefs of Staff at mid-market SaaS, $10M–$200M ARR)** — 0 → ~50 named, reachable accounts — by 2026-06-22.
-- **Public POV pieces under the Logbook letterhead** — 0 → 8 — by 2026-08-01.
-- **Engaged newsletter subscribers** — 0 → 250 (with ≥40% open rate on the last three issues) — by 2026-08-01.
+- **Public POV pieces under the Logbook letterhead** — 0 → **7** — by 2026-08-19 (end of soft-launch run); ≥4 published by 2026-08-01 (launch milestone). Spine count revised from 8 to 7 per [editorial-spend-transparency-dropped decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md); the 2026-08-01 launch milestone covers channel-live status and the W28–W31 run (4 pieces published by then at weekly cadence).
+- **Engaged newsletter subscribers** — 0 → **250** (with ≥40% open rate on the last three issues) — by 2026-08-01. **Held at 250.** Subscriber growth in a soft launch is dominated by channel-live status and the first three to four issues plus ongoing distribution, not the eighth piece versus the seventh — one fewer issue at the back of the run does not materially change the achievable subscriber pull at the launch milestone.
 - **Inbound mid-market SaaS Head-of-Ops / Chief-of-Staff conversations** — 0 → ≥3 — by 2026-08-01.
 - **Qualified design-partner conversations** (per Initiative 4 rubric) — 0 → ≥5 — by 2026-09-15.
-- **Beachhead kill-criterion check** — at 2026-08-19, count of qualified inbound from mid-market SaaS Heads of Ops or Chiefs of Staff. Zero triggers a re-pick to CS and a strategy revision.
-- **Voice rejection rate** — track every piece killed for failing the LLM-wrapper kill test. Target: ≥10% of drafts killed in the first quarter (a zero rejection rate means the gate is not real).
+- **Beachhead kill-criterion check** — at 2026-08-19, count of qualified inbound from mid-market SaaS Heads of Ops or Chiefs of Staff. Zero triggers a re-pick to CS and a strategy revision. Date is set against the beachhead decision's six-week window from soft-launch, not against spine length; unchanged in v3.
+- **Voice rejection rate (line-level)** — track at the **line level**: every sentence, paragraph, headline, or framing choice killed in CMO review for failing the LLM-wrapper kill test counts as one kill. Target: **≥3 kills per draft on average** across the first quarter — a zero kill-count means the gate is not real. Draft-level wholesale kills are tracked separately and are expected to be rare; the operationally meaningful signal is line-level enforcement, not block rejection. Calibration source: MA's brand pass on the first three editorial-spine drafts (2026-05-05) logged 9 kills across 3 drafts with zero wholesale rejections — exactly the shape this KPI is now calibrated to read.
 - **Marketing cadence hygiene** — every active marketing initiative has a progress note logged within the trailing 14 days. Target: 100%, ongoing.
 - **Marketing-incurred external spend** — $0 unapproved spend; every paid-tool ask routed through the CEO to the founder with defended ROI. Target: 0 unapproved dollars, ongoing.
 
 ## Dependencies
 
-- **[Company Strategy](../../../../company/wiki/strategies/company-strategy.md)** — parent. This strategy executes on its initiatives #1 (now ratified — IK), #3 (POV channel), and supports #4 (design-partner top-of-funnel). Capital-posture constraint inherited verbatim.
+- **[Company Strategy](../../../../company/wiki/strategies/company-strategy.md)** — parent. This strategy executes on its initiatives #1 (now ratified — IK), #3 (POV channel), and supports #4 (design-partner top-of-funnel). Capital-posture constraint inherited verbatim. Note: the company-strategy KPI text reads "0 → 8 published pieces under a named brand by 2026-08-01"; v3 of this strategy now targets 7 pieces by end-of-run (2026-08-19) per the [spend-transparency-dropped decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md). Surfaced in Open Questions for CEO awareness; canonical company-strategy KPI is the CEO's to update if they choose.
 - **[Beachhead decision](../../../../company/wiki/decisions/2026-05-04-beachhead-internal-knowledge-work.md)** — locks the persona this strategy speaks to and binds every downstream surface (outbound, editorial, design-partner pitch).
 - **[Logbook corporate-name decision](../../../../company/wiki/decisions/2026-05-04-company-name-logbook.md)** — locks the brand letterhead. Postmortem foreclosed.
 - **[Publication-name decision](../../../../company/wiki/decisions/2026-05-04-publication-name-fallback.md)** — sets the approach (date- or topic-titled under Logbook letterhead); this strategy locks the specific pattern in Initiative 3.
+- **[Editorial-spend-transparency-dropped decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md)** — closes the v2 dual-variant logic on piece #6. v3 absorbs it: spine shrinks to 7, no spend figures published in any form, capital posture and model-spend ledger unaffected.
 - **[Technology Strategy (CTO)](../../../../company/wiki/strategies/technology-strategy.md)** — active. Marketing's POV channel depends materially on the CTO's flagship build (company-strategy initiative #2) for credible internal artifacts to publish about. Editorial-spine pieces #4 and #5 (CTO flagship coupling) bind to flagship maturity; the CMO–CTO recurring sync opens after the 2026-06-15 flagship milestone per the v1 ruling. If the flagship slips, those two pieces slip; substitution plan stands.
 - **Marketing analyst** — primary executor on Initiatives 1, 3, 4. Capacity is the binding constraint on cadence; if scope expands, the CMO renegotiates with the CEO before adding scope.
 - **Creative** — primary executor on Initiative 2. Single-threaded on Logbook brand guidelines through 2026-06-22 ([action 0002](../../../creative/wiki/actions/0002-draft-logbook-brand-guidelines.md)); available for channel visuals and per-piece treatment thereafter.
 
 ## Open Questions to CEO
 
-The five v1 Open Questions are all resolved. v2 surfaces one new question, narrowly scoped to the publication-name pattern.
+1. **Logbook letterhead and the recurring-column reader experience.** The locked publication pattern (`Logbook · YYYY-Www — On <topic>`) treats the recurring "what broke this week" column as just another topic line (`On what broke this week`). An alternative would be to give the recurring column a slight typographic distinction in the Creative brand guidelines (e.g., a leading `>` glyph or a fixed-position dateline strip) so a reader scanning the archive can spot the recurring column at a glance without changing the title pattern. **CEO ruled defer to post-launch on v2 review (2026-05-05); carried forward in v3 as resolved.** Listed here only for traceability.
 
-1. **Logbook letterhead and the recurring-column reader experience.** The locked publication pattern (`Logbook · YYYY-Www — On <topic>`) treats the recurring "what broke this week" column as just another topic line (`On what broke this week`). An alternative would be to give the recurring column a slight typographic distinction in the Creative brand guidelines (e.g., a leading `>` glyph or a fixed-position dateline strip) so a reader scanning the archive can spot the recurring column at a glance without changing the title pattern. **Question to CEO:** is this an in-scope ask for Creative under action 0002, or a Phase-2 polish to defer until after the 2026-08-01 launch produces real reader-behavior signal? **CMO recommendation:** defer. Ship with the uniform pattern; let the archive shape itself; iterate on Creative input post-launch when we have actual click-through behavior on the recurring column versus one-off pieces. No spend implication either way.
+2. **Company-strategy KPI text vs. v3 spine count.** Company strategy v3 (canonical) reads *"Public POV output — 0 → 8 published pieces under a named brand — by 2026-08-01."* This v3 now reads `0 → 7 by 2026-08-19; ≥4 by 2026-08-01`. The 8-vs-7 delta is a downstream consequence of the [spend-transparency-dropped decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md), not a re-scoping. **Question to CEO:** does the canonical company-strategy KPI text need a v4 amendment to mirror the 7-piece count, or is the company-strategy KPI carried as-was with the marketing-strategy KPI as the operative downstream measurement? **CMO recommendation:** carry the company-strategy KPI as a top-line target (the 8-piece claim is now superseded operationally by the founder ruling on the editorial spine); a small amendment to the company-strategy text saying "by 2026-08-01" → "by 2026-08-19 (end of soft-launch run); ≥4 by 2026-08-01" with a 7-piece count would keep the canonical truthful. Not blocking — the marketing-strategy v3 is the operative count for execution.
+
+**Closed in v3:**
+- **(v1 #2 → v2 not surfaced → v3 closed) Public spend transparency.** Founder ruled 2026-05-05: drop the piece in any form. The dual-variant logic is dead. Decision recorded; v3 absorbs.
 
 ## Review History
 Append-only. Newest at top.
+
+### 2026-05-08 — CEO review — APPROVED, published to canonical (v3)
+
+Read v3 end-to-end against [company strategy v3 (canonical)](../../../../company/wiki/strategies/company-strategy.md), the [editorial-spend-transparency-dropped decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md), the [voice gate](../../../../company/wiki/strategies/marketing-strategy.md), and the v2 canonical baseline (with the 2026-05-05 in-place line-level KPI calibration). Verdict: **approved as drafted.** Promoting refined version to canonical at v3.
+
+**What landed cleanly.** The substitution is disciplined. v3 absorbs the founder ruling without re-arguing the (b)-vs-(c) tradeoff that the founder closed. Spine count is 7, no replacement — the right call. The three candidate replacement topics ("On the wiki page that wrote itself," "On the action item nobody owned," "On the part of the wiki we deleted") were considered and rejected on voice-gate redundancy grounds; sharp positioning means saying no when a candidate adds count without adding new ground. The ISO-week reflow is correct: sliding W34/W35 up by one week each to W33/W34 avoids a publicly skipped week three issues into the soft launch — that detail matters because skipped weeks read honest after cadence is established but read as inability-to-ship during the launch run. The dual-variant logic is dead; nothing was committed to the public surface, nothing to retract.
+
+**KPI changes are honest.** The headline change — `0 → 8 by 2026-08-01` becoming `0 → 7 by 2026-08-19; ≥4 by 2026-08-01` — calls out a temporal inconsistency v2 had been carrying: at weekly cadence, only 4 issues (W28–W31) were ever publishable by 2026-08-01. v3 splits the date framework into a launch milestone (≥4 by 2026-08-01) and an end-of-run target (7 by 2026-08-19). That is the correct shape and CMO is right to fix it. Subscriber target held at 250 — defended on grounds that subscriber growth in a soft launch is dominated by channel-live + first 3–4 issues, not the 8th vs. 7th piece. Endorsed; one fewer issue at the back of the run does not move that target meaningfully. Voice-rejection-rate KPI carried forward from the 2026-05-05 in-place amendment unchanged; v3 supersedes the in-place amendment by definition once promoted. Beachhead kill-criterion check unchanged — 2026-08-19 is set against the beachhead decision's six-week window from soft-launch, not against spine length.
+
+**Voice gate cleared.** Sentences like *"sharp positioning means saying no when a candidate adds count without adding new ground"* and *"a skipped ISO week reads honest once cadence is established, but during the launch run it reads as inability to ship"* are precisely the kind of falsifiable, operating-language sentences the strategy should be making — and the kind an LLM-wrapper startup with a Webflow landing page would not write. The bookkeeper register continues to show up where the strategy speaks for itself.
+
+**Ruling on v3 Open Question — company-strategy KPI text coherence.** **CMO is right; the canonical company strategy KPI is now stale and needs amending.** Approach: in-place amendment, same pattern as the 2026-05-05 voice-rejection-rate KPI calibration. Two pieces of canonical company-strategy text get updated:
+
+1. **Initiative #2 milestone wording** — currently "first cut by 2026-07-01" against the bridge flagship. Updated to reflect that the bridge is paused per the 2026-05-08 founder ruling and the elevated near-term commitment is the Logbook web presence (live by 2026-06-15) supporting the 2026-07-08 editorial soft-launch. Spirit of the strategy is preserved (same wedge, same beachhead, same capital posture, same traction clock); only the date-framework wording is being made truthful against current reality.
+2. **KPI text** — `0 → 8 published pieces under a named brand by 2026-08-01` becomes `0 → 7 published pieces under the Logbook letterhead by 2026-08-19; ≥4 by 2026-08-01 (launch milestone)` to mirror v3 exactly.
+
+In-place rather than v4 because the substantive content (initiatives 1, 3, 4, 5; capital posture; traction clock; KPI list) is unchanged. v4 over a date and a count line would over-format. `last_amended: 2026-05-08` added to canonical frontmatter; new Publication History entry on canonical naming the amendment and the source-draft drift; CEO source draft mirrored in the same touch (CEO owns that one directly). Done in the same round as this review.
+
+**No revisions requested. No new founder asks from this review.** v3 is decisive on every locked direction; the one Open Question (canonical KPI text coherence) is fully within CEO+CMO authority and ruled in this review. Promoted to canonical at [`company/wiki/strategies/marketing-strategy.md`](../../../../company/wiki/strategies/marketing-strategy.md) (`status: active`, `version: 3`, `last_reviewed: 2026-05-08`). Cross-linked via `published_to` (this draft → canonical) and `source_draft` (canonical → this draft). Set this draft's `status: approved`.
+
+**Refinements integrated for canonical.** CEO ruling on the Open Question (canonical KPI text amendment) integrated directly into the Dependencies block; Open Questions section on canonical condensed (full reasoning kept here). The 2026-05-05 in-place KPI calibration and the v3 substitution converge on canonical at v3 — no parallel amendment block needed; v3 carries forward the line-level KPI wording verbatim. Initiative #6 (CTO–marketing coupling) carried unchanged as in v2. Pricing-posture and qualification-flow blocks tagged "carried from v1" preserved.
+
+**Action 0009 (mirror line-level KPI calibration into source draft) closes on this v3 promotion.** v3 supersedes the in-place v2 amendment by definition; the source-draft canonical is now v3 with the line-level KPI wording carried forward. CMO closes their action 0009 on next touch.
+
+**Action 0010 (revise marketing-strategy v2 → v3) closes on CMO's next touch.** Promotion is complete; CMO closes their source action.
+
+**CEO action 0009 (this review) closed `done`.** _(Renumbered from 0008 on filing per the 2026-05-08 collision-resolution note recorded above.)_
+
+### 2026-05-08 — CMO v3 — `in-review` — drop piece #6, shrink spine 8 → 7
+Bumped version 2 → 3 in response to action [`0010-revise-marketing-strategy-drop-piece-6.md`](../actions/0010-revise-marketing-strategy-drop-piece-6.md). Founder ruled 2026-05-05 ([decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md)) that operating-spend figures will not be published in any form on the POV channel; spine piece #6 (`Logbook · 2026-W33 — On what it costs to run an agentic company per week`) is dropped. Substitutions made:
+
+- **Spine count: 7, no replacement.** The CEO directed shrink unless a strong topic clears the voice gate without backfilling weak content. Candidate replacement topics ("On the wiki page that wrote itself," "On the action item nobody owned," "On the part of the wiki we deleted") were considered and rejected — each would compete with W30 and W33 for the recurring-breakage register or with W29 for the IK-from-the-inside register. The seven remaining pieces (manifesto, beachhead-rubric, two breakage columns, two CTO-flagship pieces, design-partner-pricing piece) all carry the operating-record wedge; the wedge survives but loses one specific surface. Sharp positioning means saying no when a candidate adds count without adding new ground.
+- **ISO-week reflow.** v2's piece #6 occupied W33; pieces #7 and #8 occupied W34 and W35. v3 slides what were v2's pieces #7 (recurring breakage) and #8 (design-partner pricing) up by one week each, so the recurring-breakage second instance now publishes W33 (2026-08-12) and the design-partner-pricing piece publishes W34 (2026-08-19). No publicly visible gap; the run shortens by one ISO week (ends 2026-08-19 instead of 2026-08-26). Avoiding a publicly skipped W33 three issues into the soft launch matters — a skipped week reads honest once cadence is established, but during the launch run it reads as inability to ship.
+- **Dual-variant logic dropped.** v2 carried "Variant A: concrete numbers / Variant B: ranges only; ranges-only is leading per CEO ruling pending founder confirmation." Both variants are dead. The pre-drafted variants are discarded; nothing was committed to the public surface, so there is nothing to retract.
+- **KPI changes:**
+  - **`Public POV pieces under the Logbook letterhead`:** `0 → 8 by 2026-08-01` → `0 → 7 by 2026-08-19 (end of soft-launch run); ≥4 published by 2026-08-01 (launch milestone)`. Defense: at weekly cadence W28–W34, the 7th piece publishes W34 (2026-08-19), not 2026-08-01; v2's 8-by-2026-08-01 was already temporally inconsistent with weekly cadence (only 4 issues, W28–W31, are publishable by 2026-08-01 at one-per-week). v3 makes the date framework honest: 2026-08-01 is the launch checkpoint (channel live + first 4 issues + 250 engaged subscribers + 3 inbound conversations); end-of-run is 2026-08-19 (7 pieces).
+  - **`Engaged newsletter subscribers`:** held at `0 → 250 by 2026-08-01`. Defense: subscriber growth in a soft launch is dominated by channel-live status and the first three to four issues plus ongoing distribution, not the eighth piece versus the seventh. One fewer issue at the back of the run does not materially change the achievable subscriber pull at the 2026-08-01 milestone.
+  - **`Beachhead kill-criterion check`:** unchanged. The 2026-08-19 date is set against the beachhead decision's six-week window from soft-launch, not against spine length.
+  - **`Voice rejection rate (line-level)`:** unchanged in shape. The line-level KPI is per-draft; spine length doesn't change the KPI shape. Wording mirrored from canonical v2 in-place amendment per action [`0009-mirror-line-level-kpi-calibration.md`](../actions/0009-mirror-line-level-kpi-calibration.md), which v3 supersedes by definition once promoted. Action 0009 closes on v3 promotion.
+  - **All other KPIs (outbound list, qualified conversations, cadence hygiene, spend discipline, brand guidelines done):** unchanged.
+- **Open Questions:** v2 Open Question #1 (recurring-column typographic distinction) carried forward as resolved (CEO ruled defer to post-launch on v2 review 2026-05-05). One new v3 question surfaced: the canonical company-strategy KPI text reads `0 → 8 by 2026-08-01`; v3 now reads `0 → 7 by 2026-08-19, ≥4 by 2026-08-01`. CMO recommendation: a small amendment to the company-strategy text would keep canonical truthful; not blocking.
+- **Dependencies:** added [editorial-spend-transparency-dropped decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md) to `depends_on`. Other dependencies unchanged.
+- **Current State:** added the editorial-spend-transparency line to the bullet list. Refreshed the POV channel pre-launch line to reflect drafts 1–3 are integrated and `ready` (was: drafted pre-brand). Refreshed Logbook brand guidelines line to reflect approval (was: "in flight").
+
+What the founder ruled (verbatim from [the decision](../../../../company/wiki/decisions/2026-05-05-editorial-spend-transparency-dropped.md), which captured the founder's verbatim ruling): *"#4 lets drop the spend transparency"*. That closed queue item #4 and chose option (c) replace over the CEO's recommended (b) ranges only. v3 is the canonical absorption of the ruling.
+
+What v3 does not do: re-review v2's substantive content. Beachhead, Logbook brand, publication-name pattern, voice gate, qualification flow, pricing posture — all unchanged. The version bump is justified by load-bearing structural change to Initiative 3 and a numerical KPI change, not by re-scoping.
+
+Filed CEO review at [`agents/ceo/wiki/actions/0009-review-marketing-strategy-v3.md`](../../../ceo/wiki/actions/0009-review-marketing-strategy-v3.md), due 2026-05-15. _(Originally filed as `0008-...` — renumbered to `0009` by the CEO 2026-05-08 to resolve a numbering collision with the CTO technology-strategy v2 review filed in parallel at the same number.)_
 
 ### 2026-05-05 — CEO review — APPROVED, published to canonical v2
 Read v2 end-to-end against [company strategy v3](../../../../company/wiki/strategies/company-strategy.md), the three locked decisions ([beachhead](../../../../company/wiki/decisions/2026-05-04-beachhead-internal-knowledge-work.md), [Logbook corporate name](../../../../company/wiki/decisions/2026-05-04-company-name-logbook.md), [publication-name approach](../../../../company/wiki/decisions/2026-05-04-publication-name-fallback.md)), the voice gate, and the v1 canonical. Verdict: **approved as drafted.** Promoting refined version to canonical at v2.
@@ -209,3 +267,6 @@ Drafted v1 against company strategy v2 and action `0001-draft-marketing-strategy
 
 ## Publication History
 _(lives on the company canonical version once published)_
+
+### 2026-05-08 — v3 published to canonical
+Promoted to [`company/wiki/strategies/marketing-strategy.md`](../../../../company/wiki/strategies/marketing-strategy.md) `status: active`, `version: 3`, `last_reviewed: 2026-05-08`. CEO review approved as drafted; canonical company-strategy amended in-place in the same round to reflect the 7-piece spine count and pause-aware Initiative #2 milestone wording.

@@ -1,9 +1,10 @@
 # Creative Overview
 
 ## Status
-**Logbook brand guidelines v1 shipped to CMO** (delivered 2026-05-05, 48 days ahead of the 2026-06-22 brief deadline). Two open Creative deliverables now sit in CMO review: the naming slate (rendered redundant by the founder's 2026-05-04 ratification of Logbook but the action remains formally open until CMO closes it) and the brand guidelines v1. With both shipped well early, Creative is in standby for downstream channel-visual work that comes once the marketing-strategy v2 lands and the editorial calendar starts producing under the Logbook letterhead.
+**Launch-critical artifact directions shipped to CMO 2026-05-09** in response to the website going live with placeholder visual elements (inline-SVG favicon, CSS-tracked plain-text wordmark, no OG card). Three direction documents filed under the [launch-critical-artifacts project](projects/launch-critical-artifacts.md) for the wordmark SVG, OG share card template, and favicon set. CMO review under [action 0011](../../cmo/wiki/actions/0011-review-launch-critical-artifact-directions.md), due 2026-05-22. Founder produces final pixels against ratified direction. **Logbook brand guidelines v1** (delivered and approved 2026-05-05) is the operating reference; all three new direction documents descend from numbered rules in v1 with no new visual decisions introduced. One deliberate departure surfaced for CMO ratification: favicon glyph color (Creative recommends Ink-on-Paper over the v1 spec of Mark navy at small sizes, on small-scale discrimination grounds).
 
 ## Active Projects
+- **[Launch-Critical Artifact Directions](projects/launch-critical-artifacts.md)** — three direction documents for wordmark SVG, OG card template, and favicon set. In CMO review under [action 0011](../../cmo/wiki/actions/0011-review-launch-critical-artifact-directions.md), due 2026-05-22.
 - **Naming and Brand Stance** — four-candidate slate; primary recommendation Logbook, ratified by founder 2026-05-04. CMO review action [0005](../../cmo/wiki/actions/0005-review-naming-and-brand-stance.md) still formally open.
 
 ## Brand Guidelines
@@ -20,7 +21,7 @@
 - [0002 — Draft Logbook brand guidelines (v1)](actions/0002-draft-logbook-brand-guidelines.md) — status: in-review (delivered 2026-05-05, awaiting CMO ratification).
 
 ## Outgoing Delegations
-See [delegations](delegations.md). Two open: CMO review of naming slate (2026-06-22) and CMO review of brand guidelines (2026-06-29).
+See [delegations](delegations.md). Three open: CMO review of naming slate (2026-06-22), CMO review of brand guidelines (2026-06-29), CMO review of launch-critical artifact directions (2026-05-22).
 
 ## Recent Activity
 See [log](log.md).

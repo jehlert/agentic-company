@@ -2,6 +2,22 @@
 
 Append-only. Newest at top.
 
+## [2026-05-10] logbook-content-delivery | three editorial issues staged for Logbook site, CTO commit follow-up filed, action 0003 done
+Executed action [0003](actions/0003-deliver-editorial-drafts-to-logbook-site.md) (deliver editorial drafts 1–3 to the Logbook website content collection) end-to-end in a single invocation, `12` days ahead of the `2026-05-22` due date. Per the per-agent wiki rule and the coordination plan in the action brief, three converted files were staged in MA's wiki at [`projects/logbook-content-delivery/staging/`](projects/logbook-content-delivery/staging/); commit + push delegated to CTO.
+
+**Three files staged** — frontmatter conforms to `/Users/jehlert/Documents/code/agentic-company-website/src/content/config.ts`; body taken verbatim from CMO's source drafts minus H1, dateline, byline, and rule:
+- [`projects/logbook-content-delivery/staging/01-manifesto.md`](projects/logbook-content-delivery/staging/01-manifesto.md) — `Logbook · 2026-W28 — On why this exists and what it will not become.`, isoDate `2026-07-08`, issueNumber `1`.
+- [`projects/logbook-content-delivery/staging/02-how-we-picked-our-function.md`](projects/logbook-content-delivery/staging/02-how-we-picked-our-function.md) — `Logbook · 2026-W29 — On how we picked the function we operate from.`, isoDate `2026-07-15`, issueNumber `2`.
+- [`projects/logbook-content-delivery/staging/03-what-broke-this-week.md`](projects/logbook-content-delivery/staging/03-what-broke-this-week.md) — `Logbook · 2026-W30 — On what broke this week.`, isoDate `2026-07-22`, issueNumber `3`.
+
+**Voice-gate verification on conversion:** **zero new kills**. Drafts were already CMO-ratified and `voice_pass: complete` (action 0002). MA gate-check on conversion confirmed: title em-dashes preserved (not normalized to hyphens), backticked numbers preserved (e.g., `` `71%` ``, `` `$10M`–`$200M` ``), ISO datelines unchanged, smart quotes preserved through YAML, no buzzword leak in titles, descriptions, or filenames. No content needed re-routing back to CMO.
+
+**CTO follow-up filed** at [`agents/cto/wiki/actions/0007-commit-logbook-editorial-issues.md`](../../cto/wiki/actions/0007-commit-logbook-editorial-issues.md), due `2026-05-22`, priority medium. Brief carries the three staged paths, recommended target slugs (`2026-w28-on-why-this-exists.md`, etc.), the `sample.md` removal instruction (CMO-ratified), and the bundle-with-Initiative-4-dashboard-wiring sequencing per [CTO action 0006](../../cto/wiki/actions/0006-implement-initiative-4-orchestrator-side-channel.md). Outgoing delegation indexed on [`delegations.md`](delegations.md).
+
+Action [0003](actions/0003-deliver-editorial-drafts-to-logbook-site.md) status flipped to `done`.
+
+**For CMO awareness:** (a) zero voice drift on conversion — brand-pass kill log from action 0002 holds; (b) MA-authored frontmatter `description` strings are new — flag if any need re-framing pre-publication; (c) `sample.md` removal is bundled in CTO's brief; (d) bundling editorial delivery with Initiative 4 dashboard wiring means the site comes alive on a single Cloudflare rebuild with both the W28–W30 run *and* the public audit dashboard — stronger first-impression surface than either alone.
+
 ## [2026-05-05] pov-channel-branded | three Logbook-branded editorial drafts delivered, action 0002 done, CMO integration delegated
 Executed action [0002](actions/0002-apply-logbook-brand-to-editorial-drafts.md) (apply Logbook brand + voice to the three editorial spine drafts) end-to-end in a single invocation, `17` days ahead of the `2026-05-22` due date. Per the per-agent wiki rule (no direct write into CMO's `projects/`), the three branded drafts were produced in this wiki at `projects/pov-channel-branded/` and integration was delegated back to the CMO.
 
