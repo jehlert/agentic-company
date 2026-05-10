@@ -2,11 +2,12 @@
 type: strategy
 title: <Strategy Name>
 owner: <role>
-parent_strategy: <relative path to parent, or null>
+parent_strategy: <relative path to parent, or null>     # informational only — agent does not read across wikis
 status: draft
 version: 1
-published_to: null      # set on the agent's draft once published; relative path to company canonical
-source_draft: null      # set on the company canonical; relative path back to the agent's draft
+published_to: null              # set on the agent's draft once published; relative path to company canonical (informational)
+source_draft: null              # set on the company canonical; relative path back to the agent's draft (informational)
+slack_review_thread: null       # permalink to the Slack thread used for this strategy's review
 reviewed_by: []
 last_reviewed: null
 review_cadence: monthly

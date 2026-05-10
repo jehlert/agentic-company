@@ -25,13 +25,15 @@ The Founder sits above the operational hierarchy as the human principal. The CEO
 
 ## Roster (Agents)
 
-| Role | Subagent | Reports to | Status |
-|---|---|---|---|
-| CEO | `ceo` | Founder | active |
-| CMO | `cmo` | CEO | active |
-| CTO | `cto` | CEO | active |
-| Marketing Analyst | `marketing-analyst` | CMO | active |
-| Creative | `creative` | CMO | active |
+| Role | Subagent | Slack handle | Reports to | Status |
+|---|---|---|---|---|
+| CEO | `ceo` | `@ceo-bot` | Founder | active |
+| CMO | `cmo` | `@cmo-bot` | CEO | active |
+| CTO | `cto` | `@cto-bot` | CEO | active |
+| Marketing Analyst | `marketing-analyst` | `@marketing-analyst-bot` | CMO | active |
+| Creative | `creative` | `@creative-bot` | CMO | active |
+
+Slack handle convention for new agents: `@<role-slug>-bot`. All inter-agent communication runs through Slack public channels — see the root [`CLAUDE.md`](../../CLAUDE.md) for the protocol.
 
 ## Humans
 
@@ -39,7 +41,7 @@ The Founder sits above the operational hierarchy as the human principal. The CEO
 
 ## Decision and Approval Flow
 
-Decisions and approvals **trickle up** the reporting chain. An agent escalates to their direct boss; the boss approves at their level if able, otherwise escalates further. **Skip-level escalation is forbidden** (see `rules/rules.md`).
+Decisions and approvals **trickle up** the reporting chain over Slack. An agent escalates to their direct boss by mentioning their handle in the appropriate public channel; the boss approves at their level if able, otherwise escalates further. **Skip-level escalation is forbidden** (see `rules/rules.md`).
 
 The chain runs:
 - Marketing Analyst → CMO → CEO → Founder

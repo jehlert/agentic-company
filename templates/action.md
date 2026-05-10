@@ -6,8 +6,9 @@ owner: <role or person>
 assigned_by: <role>
 due_date: YYYY-MM-DD
 priority: medium
-source_meeting: <relative path or null>
-source_strategy: <relative path or null>
+source_slack: <permalink to originating Slack message — primary link of record>
+source_meeting: <path within own wiki, or null>
+source_strategy: <path within own wiki, or null>
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 tags: []
